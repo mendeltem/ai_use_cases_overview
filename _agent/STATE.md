@@ -1,0 +1,103 @@
+# Working state of this page (AI use-case board)
+
+This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
+because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
+
+- Last nightly check: 2026-12-01
+- Last change to the page: 2026-12-01
+- Sections checked in the last run: card details (all clusters), header date
+
+## What this page covers
+
+One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in `deployments.json`. The nightly job appends a dated update sentence with a source link to the detail of an existing card (EN, DE, MN) and moves the header date. New use cases are collected below as candidates; a new card needs cluster, ratings and a picture.
+
+## Sources used (newest last, with date)
+
+- 2026-12-01 [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood/) (iFood Engineering blog)
+- 2026-12-01 [Richpanel helps companies automate 50% of support in 30 days](https://openai.com/business/customer-stories/richpanel-ai-customer-support/) (Richpanel)
+- 2026-12-01 [NVIDIA Open Models Advance Frontier for Enterprises and Industries (GR00T 2 testers)](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries) (NVIDIA Newsroom)
+
+## Open items: candidate news not yet added
+
+- 2026-12-01 [Alpamayo 2 Edge: Caterpillar, Windmill AI, Serve Robotics, PORT, Quantum Systems named as developing, testing or evaluating](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries): fits autonomous mining/construction or delivery robots; all testing or evaluating, no outcome numbers yet
+- 2026-12-01 [Kumo models: DoorDash, Expedia Group, PayPal working with them (fraud, recommendations, demand)](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries): fits fraud / recommendation cards; no measured outcome given
+
+## Update procedure
+
+1. Pull the repository (git pull --rebase).
+2. Collect news since the last run from the primary-source feeds below (company newsrooms, research blogs, journals).
+3. Triage: keep only items that are (board) a concrete AI use case with a named organisation and a measurable
+   outcome, or (Nvidia page) Nvidia product, model, partnership or financial news. Fetch each primary page; it must
+   answer HTTP 200.
+4. Extract the key facts from the primary page; mark each item announced / early access / released / pilot / production.
+5. Check against the current page text; skip what the page already says.
+6. Draft one short dated sentence in the page's own style and language(s), with the source link. Every number must
+   appear in the source. Nvidia page: observed facts only, no what-if.
+7. Apply at most 3 edits per night; everything else goes to the candidate list below.
+8. Gates: every new link answers HTTP 200; the page loads headless with 0 console errors; no internal or personal
+   data in the diff; author mendeltem without co-author lines. Then one commit, pull --rebase, push.
+   Any failed gate: no push. Undo a published update with `git revert <commit>`.
+9. Date rule (user, 01.12.2026): whenever something is updated, also update every date on the page that refers to
+   it -- "Stand"/"as of"/last-updated stamps, per-section and per-company dates, "Quartal bis" rows. Never touch a
+   date whose content was not re-checked. In this job: a news line carries its own date; a card update moves the
+   board's "As of" date; quarter and price refreshes (repo tools quartale.py, kurse.py) set their own stamps; a
+   company's assessment date ("Einordnung", analysen.json "stand") changes only when its whole text was re-checked.
+
+## Primary-source feeds
+
+- NVIDIA Newsroom: https://nvidianews.nvidia.com/releases.xml
+- NVIDIA Blog: https://blogs.nvidia.com/feed/
+- Google Blog: https://blog.google/rss/
+- Google DeepMind Blog: https://deepmind.google/blog/rss.xml
+- OpenAI News: https://openai.com/news/rss.xml
+- Microsoft News: https://news.microsoft.com/feed/
+- AWS Machine Learning Blog: https://aws.amazon.com/blogs/machine-learning/feed/
+- AWS Industries Blog: https://aws.amazon.com/blogs/industries/feed/
+- Hugging Face Blog: https://huggingface.co/blog/feed.xml
+- Nature: machine learning: https://www.nature.com/subjects/machine-learning.rss
+- MIT News: AI: https://news.mit.edu/rss/topic/artificial-intelligence2
+
+<!-- state-json
+{
+ "last_run": "2026-12-01",
+ "last_update": "2026-12-01",
+ "sections_checked": [
+  "card details (all clusters)",
+  "header date"
+ ],
+ "sources": [
+  {
+   "date": "2026-12-01",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood/",
+   "feed": "iFood Engineering blog"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Richpanel helps companies automate 50% of support in 30 days",
+   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support/",
+   "feed": "Richpanel"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries (GR00T 2 testers)",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "feed": "NVIDIA Newsroom"
+  }
+ ],
+ "candidates": [
+  {
+   "date": "2026-12-01",
+   "title": "Alpamayo 2 Edge: Caterpillar, Windmill AI, Serve Robotics, PORT, Quantum Systems named as developing, testing or evaluating",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "note": "fits autonomous mining/construction or delivery robots; all testing or evaluating, no outcome numbers yet"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Kumo models: DoorDash, Expedia Group, PayPal working with them (fraud, recommendations, demand)",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "note": "fits fraud / recommendation cards; no measured outcome given"
+  }
+ ]
+}
+-->
