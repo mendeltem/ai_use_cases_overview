@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-01
-- Last change to the page: 2026-12-01
+- Last nightly check: 2026-12-02
+- Last change to the page: 2026-12-02
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -16,6 +16,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-01 [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood/) (iFood Engineering blog)
 - 2026-12-01 [Richpanel helps companies automate 50% of support in 30 days](https://openai.com/business/customer-stories/richpanel-ai-customer-support/) (Richpanel)
 - 2026-12-01 [NVIDIA Open Models Advance Frontier for Enterprises and Industries (GR00T 2 testers)](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries) (NVIDIA Newsroom)
+- 2026-12-02 [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) (Google DeepMind)
+- 2026-12-02 [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=) (Google DeepMind)
 
 ## Open items: candidate news not yet added
 
@@ -59,8 +61,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-01",
- "last_update": "2026-12-01",
+ "last_run": "2026-12-02",
+ "last_update": "2026-12-02",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -83,6 +85,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries (GR00T 2 testers)",
    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
    "feed": "NVIDIA Newsroom"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "feed": "Google DeepMind"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+   "feed": "Google DeepMind"
   }
  ],
  "candidates": [
