@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-02
-- Last change to the page: 2026-12-02
+- Last nightly check: 2026-12-03
+- Last change to the page: 2026-12-03
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -18,11 +18,16 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-01 [NVIDIA Open Models Advance Frontier for Enterprises and Industries (GR00T 2 testers)](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries) (NVIDIA Newsroom)
 - 2026-12-02 [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) (Google DeepMind)
 - 2026-12-02 [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=) (Google DeepMind)
+- 2026-12-03 [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy/) (OpenAI)
 
 ## Open items: candidate news not yet added
 
 - 2026-12-01 [Alpamayo 2 Edge: Caterpillar, Windmill AI, Serve Robotics, PORT, Quantum Systems named as developing, testing or evaluating](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries): fits autonomous mining/construction or delivery robots; all testing or evaluating, no outcome numbers yet
 - 2026-12-01 [Kumo models: DoorDash, Expedia Group, PayPal working with them (fraud, recommendations, demand)](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries): fits fraud / recommendation cards; no measured outcome given
+- 2026-12-02 [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/): new use case: National AI research program for science and energy; status production; outcome: hundreds of projects drawn from more than 5,000 proposals; 70 partners committed $2.5 billion; NVIDIA involved in more t
+- 2026-12-02 [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/): new use case: National AI research program (DOE Genesis Mission); status production; outcome: Hundreds of projects launched from more than 5,000 proposals; 70 partners committed $2.5 billion; NVIDIA involved in mor
+- 2026-12-02 [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic/): new use case: AI software testing & QA agents; status production; outcome: 1.2M commits tested, 15,000+ sessions using Mo across 2,400+ orgs, 3.6M+ tests run for customers (Sept.-Nov. 2026); Mo f
+- 2026-12-02 [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest/): new use case: Enterprise AI agent for IT/ops workflow automation; status production; outcome: 44 active dots across Leave a Nest; 1 Slack thread to request, review, and change an employee's ChatGPT usage limit
 
 ## Update procedure
 
@@ -61,8 +66,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-02",
- "last_update": "2026-12-02",
+ "last_run": "2026-12-03",
+ "last_update": "2026-12-03",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -97,6 +102,12 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
    "feed": "Google DeepMind"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy/",
+   "feed": "OpenAI"
   }
  ],
  "candidates": [
@@ -111,6 +122,30 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "Kumo models: DoorDash, Expedia Group, PayPal working with them (fraud, recommendations, demand)",
    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
    "note": "fits fraud / recommendation cards; no measured outcome given"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "note": "new use case: National AI research program for science and energy; status production; outcome: hundreds of projects drawn from more than 5,000 proposals; 70 partners committed $2.5 billion; NVIDIA involved in more t"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "note": "new use case: National AI research program (DOE Genesis Mission); status production; outcome: Hundreds of projects launched from more than 5,000 proposals; 70 partners committed $2.5 billion; NVIDIA involved in mor"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic/",
+   "note": "new use case: AI software testing & QA agents; status production; outcome: 1.2M commits tested, 15,000+ sessions using Mo across 2,400+ orgs, 3.6M+ tests run for customers (Sept.-Nov. 2026); Mo f"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest/",
+   "note": "new use case: Enterprise AI agent for IT/ops workflow automation; status production; outcome: 44 active dots across Leave a Nest; 1 Slack thread to request, review, and change an employee's ChatGPT usage limit"
   }
  ]
 }
