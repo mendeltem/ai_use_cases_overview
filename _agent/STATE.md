@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-03
-- Last change to the page: 2026-12-03
+- Last nightly check: 2026-12-04
+- Last change to the page: 2026-12-04
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -19,6 +19,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-02 [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) (Google DeepMind)
 - 2026-12-02 [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=) (Google DeepMind)
 - 2026-12-03 [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy/) (OpenAI)
+- 2026-12-04 [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit/) (OpenAI)
+- 2026-12-04 [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury/) (OpenAI)
 
 ## Open items: candidate news not yet added
 
@@ -66,8 +68,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-03",
- "last_update": "2026-12-03",
+ "last_run": "2026-12-04",
+ "last_update": "2026-12-04",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -107,6 +109,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "date": "2026-12-03",
    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
    "url": "https://openai.com/business/customer-stories/godaddy/",
+   "feed": "OpenAI"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit/",
+   "feed": "OpenAI"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury/",
    "feed": "OpenAI"
   }
  ],
