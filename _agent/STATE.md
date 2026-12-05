@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-04
-- Last change to the page: 2026-12-04
+- Last nightly check: 2026-12-05
+- Last change to the page: 2026-12-05
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -21,6 +21,7 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-03 [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy/) (OpenAI)
 - 2026-12-04 [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit/) (OpenAI)
 - 2026-12-04 [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury/) (OpenAI)
+- 2026-12-05 [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex/) (OpenAI)
 
 ## Open items: candidate news not yet added
 
@@ -68,8 +69,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-04",
- "last_update": "2026-12-04",
+ "last_run": "2026-12-05",
+ "last_update": "2026-12-05",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -121,6 +122,12 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "date": "2026-12-04",
    "title": "Pillsbury is rethinking access to its collective legal knowledge",
    "url": "https://openai.com/business/customer-stories/pillsbury/",
+   "feed": "OpenAI"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
    "feed": "OpenAI"
   }
  ],
