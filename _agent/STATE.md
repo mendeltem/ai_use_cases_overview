@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-05
-- Last change to the page: 2026-12-05
+- Last nightly check: 2026-12-08
+- Last change to the page: 2026-12-08
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -22,6 +22,9 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-04 [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit/) (OpenAI)
 - 2026-12-04 [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury/) (OpenAI)
 - 2026-12-05 [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex/) (OpenAI)
+- 2026-12-08 [Governed AI at scale: How CNX built Dwight on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/) (AWS Machine Learning Blog)
+- 2026-12-08 [How Telia scales team-owned AI agents on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/) (AWS)
+- 2026-12-08 [How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/) (AWS)
 
 ## Open items: candidate news not yet added
 
@@ -31,6 +34,10 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-02 [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/): new use case: National AI research program (DOE Genesis Mission); status production; outcome: Hundreds of projects launched from more than 5,000 proposals; 70 partners committed $2.5 billion; NVIDIA involved in mor
 - 2026-12-02 [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic/): new use case: AI software testing & QA agents; status production; outcome: 1.2M commits tested, 15,000+ sessions using Mo across 2,400+ orgs, 3.6M+ tests run for customers (Sept.-Nov. 2026); Mo f
 - 2026-12-02 [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest/): new use case: Enterprise AI agent for IT/ops workflow automation; status production; outcome: 44 active dots across Leave a Nest; 1 Slack thread to request, review, and change an employee's ChatGPT usage limit
+- 2026-12-07 [How Commonwealth Bank of Australia built agentic data lineage](https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/): new use case: Agentic data lineage & knowledge graphs; status production; outcome: 
+- 2026-12-07 [Optimize biomedical database agents on AgentCore with reinforcement learning](https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/): new use case: Biomedical database agents; status research; outcome: Reinforcement learning improved the database agents' accuracy from 47.8 percent to 73.2 percent across 138 evaluation qu
+- 2026-12-07 [Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/): fits card 'Private knowledge base over your own files' (0.9); status released; outcome: AI Activate reached general availability (GA) on September 30, 2026, about eight months after kickoff.
+- 2026-12-07 [How Piramal Finance built dynamic authorization of external APIs on AWS](https://aws.amazon.com/blogs/industries/how-piramal-finance-built-dynamic-authorization-of-external-apis-on-aws/): new use case: Dynamic API authorization on AWS; status production; outcome: Average API response time dropped from 215 ms to 133 ms (38% faster), the service handled up to 1,200 requests per secon
 
 ## Update procedure
 
@@ -69,8 +76,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-05",
- "last_update": "2026-12-05",
+ "last_run": "2026-12-08",
+ "last_update": "2026-12-08",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -129,6 +136,24 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "Sierra completes 3 months of work in 2 days with Codex",
    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
    "feed": "OpenAI"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+   "feed": "AWS Machine Learning Blog"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+   "feed": "AWS"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+   "feed": "AWS"
   }
  ],
  "candidates": [
@@ -167,6 +192,30 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
    "url": "https://openai.com/business/customer-stories/leave-a-nest/",
    "note": "new use case: Enterprise AI agent for IT/ops workflow automation; status production; outcome: 44 active dots across Leave a Nest; 1 Slack thread to request, review, and change an employee's ChatGPT usage limit"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "note": "new use case: Agentic data lineage & knowledge graphs; status production; outcome: "
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+   "note": "new use case: Biomedical database agents; status research; outcome: Reinforcement learning improved the database agents' accuracy from 47.8 percent to 73.2 percent across 138 evaluation qu"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+   "note": "fits card 'Private knowledge base over your own files' (0.9); status released; outcome: AI Activate reached general availability (GA) on September 30, 2026, about eight months after kickoff."
+  },
+  {
+   "date": "2026-12-07",
+   "title": "How Piramal Finance built dynamic authorization of external APIs on AWS",
+   "url": "https://aws.amazon.com/blogs/industries/how-piramal-finance-built-dynamic-authorization-of-external-apis-on-aws/",
+   "note": "new use case: Dynamic API authorization on AWS; status production; outcome: Average API response time dropped from 215 ms to 133 ms (38% faster), the service handled up to 1,200 requests per secon"
   }
  ]
 }
