@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-08
-- Last change to the page: 2026-12-08
+- Last nightly check: 2026-12-09
+- Last change to the page: 2026-12-09
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -25,6 +25,9 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-08 [Governed AI at scale: How CNX built Dwight on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/) (AWS Machine Learning Blog)
 - 2026-12-08 [How Telia scales team-owned AI agents on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/) (AWS)
 - 2026-12-08 [How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/) (AWS)
+- 2026-12-09 [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai/) (OpenAI)
+- 2026-12-09 [Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/) (AWS/Amazon EC2)
+- 2026-12-09 [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/) (AWS)
 
 ## Open items: candidate news not yet added
 
@@ -38,6 +41,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-07 [Optimize biomedical database agents on AgentCore with reinforcement learning](https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/): new use case: Biomedical database agents; status research; outcome: Reinforcement learning improved the database agents' accuracy from 47.8 percent to 73.2 percent across 138 evaluation qu
 - 2026-12-07 [Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/): fits card 'Private knowledge base over your own files' (0.9); status released; outcome: AI Activate reached general availability (GA) on September 30, 2026, about eight months after kickoff.
 - 2026-12-07 [How Piramal Finance built dynamic authorization of external APIs on AWS](https://aws.amazon.com/blogs/industries/how-piramal-finance-built-dynamic-authorization-of-external-apis-on-aws/): new use case: Dynamic API authorization on AWS; status production; outcome: Average API response time dropped from 215 ms to 133 ms (38% faster), the service handled up to 1,200 requests per secon
+- 2026-12-08 [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/): new use case: Enterprise AI productivity assistant; status production; outcome: Following global internal availability, NVIDIA hosted a hybrid kickoff event that drove thousands of sign-ups within fou
+- 2026-12-08 [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/): new use case: Enterprise AI productivity agents; status production; outcome: Following an internal pilot, teams across worldwide field operations, GeForce business planning, autonomous vehicle engi
 
 ## Update procedure
 
@@ -76,8 +81,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-08",
- "last_update": "2026-12-08",
+ "last_run": "2026-12-09",
+ "last_update": "2026-12-09",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -154,6 +159,24 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
    "feed": "AWS"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai/",
+   "feed": "OpenAI"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+   "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+   "feed": "AWS/Amazon EC2"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "How CentralSquare builds and tests software with AI-driven development",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+   "feed": "AWS"
   }
  ],
  "candidates": [
@@ -216,6 +239,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "How Piramal Finance built dynamic authorization of external APIs on AWS",
    "url": "https://aws.amazon.com/blogs/industries/how-piramal-finance-built-dynamic-authorization-of-external-apis-on-aws/",
    "note": "new use case: Dynamic API authorization on AWS; status production; outcome: Average API response time dropped from 215 ms to 133 ms (38% faster), the service handled up to 1,200 requests per secon"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "note": "new use case: Enterprise AI productivity assistant; status production; outcome: Following global internal availability, NVIDIA hosted a hybrid kickoff event that drove thousands of sign-ups within fou"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "note": "new use case: Enterprise AI productivity agents; status production; outcome: Following an internal pilot, teams across worldwide field operations, GeForce business planning, autonomous vehicle engi"
   }
  ]
 }
