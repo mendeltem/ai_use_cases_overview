@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-09
-- Last change to the page: 2026-12-09
+- Last nightly check: 2026-12-10
+- Last change to the page: 2026-12-10
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -28,6 +28,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-09 [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai/) (OpenAI)
 - 2026-12-09 [Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/) (AWS/Amazon EC2)
 - 2026-12-09 [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/) (AWS)
+- 2026-12-10 [Enable safe agentic payments through your agent with AgentCore payments](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/) (AWS)
+- 2026-12-10 [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/) (AWS)
 
 ## Open items: candidate news not yet added
 
@@ -43,6 +45,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-07 [How Piramal Finance built dynamic authorization of external APIs on AWS](https://aws.amazon.com/blogs/industries/how-piramal-finance-built-dynamic-authorization-of-external-apis-on-aws/): new use case: Dynamic API authorization on AWS; status production; outcome: Average API response time dropped from 215 ms to 133 ms (38% faster), the service handled up to 1,200 requests per secon
 - 2026-12-08 [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/): new use case: Enterprise AI productivity assistant; status production; outcome: Following global internal availability, NVIDIA hosted a hybrid kickoff event that drove thousands of sign-ups within fou
 - 2026-12-08 [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/): new use case: Enterprise AI productivity agents; status production; outcome: Following an internal pilot, teams across worldwide field operations, GeForce business planning, autonomous vehicle engi
+- 2026-12-09 [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra/): new use case: AI for automotive design optimization; status research; outcome: Astra found a crash can design that absorbed nearly twice as much energy as the rectangular blank while weighing less an
+- 2026-12-09 [AWS Quick for life sciences: Specialized AI for research teams](https://aws.amazon.com/blogs/industries/aws-quick-for-life-sciences-specialized-ai-for-research-teams/): fits card 'AI drug discovery' (0.9); status early access; outcome: 
 
 ## Update procedure
 
@@ -81,8 +85,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-09",
- "last_update": "2026-12-09",
+ "last_run": "2026-12-10",
+ "last_update": "2026-12-10",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -177,6 +181,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "How CentralSquare builds and tests software with AI-driven development",
    "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
    "feed": "AWS"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Enable safe agentic payments through your agent with AgentCore payments",
+   "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "feed": "AWS"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+   "feed": "AWS"
   }
  ],
  "candidates": [
@@ -251,6 +267,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
    "note": "new use case: Enterprise AI productivity agents; status production; outcome: Following an internal pilot, teams across worldwide field operations, GeForce business planning, autonomous vehicle engi"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+   "note": "new use case: AI for automotive design optimization; status research; outcome: Astra found a crash can design that absorbed nearly twice as much energy as the rectangular blank while weighing less an"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "AWS Quick for life sciences: Specialized AI for research teams",
+   "url": "https://aws.amazon.com/blogs/industries/aws-quick-for-life-sciences-specialized-ai-for-research-teams/",
+   "note": "fits card 'AI drug discovery' (0.9); status early access; outcome: "
   }
  ]
 }
