@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-10
-- Last change to the page: 2026-12-10
+- Last nightly check: 2026-12-11
+- Last change to the page: 2026-12-11
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -30,6 +30,9 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-09 [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/) (AWS)
 - 2026-12-10 [Enable safe agentic payments through your agent with AgentCore payments](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/) (AWS)
 - 2026-12-10 [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/) (AWS)
+- 2026-12-11 [How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/) (AWS)
+- 2026-12-11 [How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/) (AWS)
+- 2026-12-11 [How GUESS builds shoppable looks with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/) (AWS)
 
 ## Open items: candidate news not yet added
 
@@ -47,6 +50,10 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-08 [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/): new use case: Enterprise AI productivity agents; status production; outcome: Following an internal pilot, teams across worldwide field operations, GeForce business planning, autonomous vehicle engi
 - 2026-12-09 [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra/): new use case: AI for automotive design optimization; status research; outcome: Astra found a crash can design that absorbed nearly twice as much energy as the rectangular blank while weighing less an
 - 2026-12-09 [AWS Quick for life sciences: Specialized AI for research teams](https://aws.amazon.com/blogs/industries/aws-quick-for-life-sciences-specialized-ai-for-research-teams/): fits card 'AI drug discovery' (0.9); status early access; outcome: 
+- 2026-12-10 [How Invesco cut Kubernetes troubleshooting from 30 minutes to seconds with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/): new use case: Kubernetes AI troubleshooting assistant; status production; outcome: Kubernetes troubleshooting cut from 30 minutes to under 15 seconds (p90)
+- 2026-12-10 [Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance](https://www.nature.com/articles/s41467-026-79653-9?error=cookies_not_supported&code=245f809e-a2d5-421a-a129-dae1a5f86231): fits card 'Diagnostic AI (radiology)' (0.9); status research; outcome: AI support raised radiologist balanced accuracy from 0.698 to 0.743 and reduced reporting time from 45.6 to 30.6 seconds
+- 2026-12-10 [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai/): fits card 'Protein folding / biology' (0.9); status research; outcome: GPT-6.2 Astra's corrected half-map resolutions were within 0.1 Å of deposited resolutions on three standard specimens an
+- 2026-12-10 [From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore](https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/): new use case: AI agent governance; status pilot; outcome: The prototype counted as done only when all 11 checks passed.
 
 ## Update procedure
 
@@ -85,8 +92,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-10",
- "last_update": "2026-12-10",
+ "last_run": "2026-12-11",
+ "last_update": "2026-12-11",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -193,6 +200,24 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
    "feed": "AWS"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+   "feed": "AWS"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+   "feed": "AWS"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+   "feed": "AWS"
   }
  ],
  "candidates": [
@@ -279,6 +304,30 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "AWS Quick for life sciences: Specialized AI for research teams",
    "url": "https://aws.amazon.com/blogs/industries/aws-quick-for-life-sciences-specialized-ai-for-research-teams/",
    "note": "fits card 'AI drug discovery' (0.9); status early access; outcome: "
+  },
+  {
+   "date": "2026-12-10",
+   "title": "How Invesco cut Kubernetes troubleshooting from 30 minutes to seconds with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/",
+   "note": "new use case: Kubernetes AI troubleshooting assistant; status production; outcome: Kubernetes troubleshooting cut from 30 minutes to under 15 seconds (p90)"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance",
+   "url": "https://www.nature.com/articles/s41467-026-79653-9?error=cookies_not_supported&code=245f809e-a2d5-421a-a129-dae1a5f86231",
+   "note": "fits card 'Diagnostic AI (radiology)' (0.9); status research; outcome: AI support raised radiologist balanced accuracy from 0.698 to 0.743 and reduced reporting time from 45.6 to 30.6 seconds"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+   "note": "fits card 'Protein folding / biology' (0.9); status research; outcome: GPT-6.2 Astra's corrected half-map resolutions were within 0.1 Å of deposited resolutions on three standard specimens an"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+   "note": "new use case: AI agent governance; status pilot; outcome: The prototype counted as done only when all 11 checks passed."
   }
  ]
 }
