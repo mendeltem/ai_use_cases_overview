@@ -1,5 +1,5 @@
 {
-  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened).",
+  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened).",
   "use_cases": {
     "robotaxis-autonomous-driving": {
       "name": {
@@ -5506,6 +5506,64 @@
           "de": "Freisetzungsversuch von Debug: 14,4 Mio. Wolbachia-Männchen in drei Wohnvierteln 2018 senkten die Zahl der Weibchen in der Hochsaison um 95,5 %.",
           "src": "https://doi.org/10.1038/s41587-020-0471-x",
           "yr": "2018"
+        }
+      ]
+    },
+    "autonomous-cargo-aircraft": {
+      "name": {
+        "en": "Autonomous cargo aircraft",
+        "de": "Autonome Frachtflugzeuge"
+      },
+      "places": [
+        {
+          "n": "Otog Front Banner General Aviation Airport, Inner Mongolia (Air White Whale W5000)",
+          "c": "CHN",
+          "la": 38.18,
+          "lo": 107.48,
+          "en": "First flight of the uncrewed W5000 cargo aircraft (5 t payload) on 14 Nov 2026, 30 minutes; expressions of interest for 835 aircraft, commercial operations targeted for end-2027.",
+          "de": "Erstflug des unbemannten Frachtflugzeugs W5000 (5 t Nutzlast) am 14.11.2026, 30 Minuten; Interessensbekundungen für 835 Flugzeuge, kommerzieller Betrieb bis Ende 2027 geplant.",
+          "src": "https://www.avweb.com/aviation-news/china-uncrewed-cargo-first-flight/",
+          "yr": "2026"
+        },
+        {
+          "n": "Changzhou, Jiangsu (Air White Whale W5000 production)",
+          "c": "CHN",
+          "la": 31.811,
+          "lo": 119.974,
+          "en": "The first W5000 rolled off Air White Whale's production line in Changzhou in October 2024 and was shown at Airshow China in Zhuhai in November 2024.",
+          "de": "Die erste W5000 lief im Oktober 2024 in Changzhou vom Band von Air White Whale und wurde im November 2024 auf der Airshow China in Zhuhai gezeigt.",
+          "src": "https://www.twz.com/air/chinas-new-w5000-cargo-drone-is-the-biggest-yet",
+          "yr": "2024"
+        },
+        {
+          "n": "Zigong, Sichuan (Tengden twin-engine transport UAV)",
+          "c": "CHN",
+          "la": 29.339,
+          "lo": 104.779,
+          "en": "Tengden's twin-engine unmanned transport aircraft made its maiden flight here on 11 Aug 2024; built for regional routes of 600 to 1,800 km with 15-minute loading.",
+          "de": "Das zweimotorige unbemannte Transportflugzeug von Tengden absolvierte hier am 11.8.2024 seinen Erstflug; ausgelegt für Regionalstrecken von 600 bis 1.800 km mit 15 Minuten Beladezeit.",
+          "src": "https://www.globaltimes.cn/page/202408/1317883.shtml",
+          "yr": "2024"
+        },
+        {
+          "n": "Yantai, Shandong (Yi-Tong UAV System, TP1000)",
+          "c": "CHN",
+          "la": 37.464,
+          "lo": 121.448,
+          "en": "Yantai-based Yi-Tong UAV System flew its TP1000 (1 t payload, 1,000 km range) for the first time on 15 Mar 2025 at an airport in Shandong, 26 minutes.",
+          "de": "Yi-Tong UAV System aus Yantai flog seinen TP1000 (1 t Nutzlast, 1.000 km Reichweite) erstmals am 15.3.2025 auf einem Flughafen in Shandong, 26 Minuten.",
+          "src": "https://www.chinadaily.com.cn/a/202503/17/WS67d7e3d3a310c240449db42a.html",
+          "yr": "2025"
+        },
+        {
+          "n": "Hollister Municipal Airport, California (Reliable Robotics)",
+          "c": "USA",
+          "la": 36.893,
+          "lo": -121.41,
+          "en": "In November 2023 Reliable Robotics flew a Cessna 208B Caravan with no one on board from here for about 12 minutes, FAA-approved, with a pilot supervising from 50 miles away.",
+          "de": "Im November 2023 flog Reliable Robotics von hier eine Cessna 208B Caravan ohne Menschen an Bord, rund 12 Minuten, von der FAA genehmigt, überwacht von einem Piloten in rund 80 km Entfernung.",
+          "src": "https://www.flyingmag.com/reliable-robotics-completes-historic-cargo-flight-with-no-one-on-board/",
+          "yr": "2023"
         }
       ]
     }
