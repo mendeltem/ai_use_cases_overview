@@ -635,6 +635,7 @@ const CARD_IMG = {
   "Precision spraying (See & Spray)":"images/uc/04_agriculture__precision-spraying-see-spray.webp",
   "Milking robots":"images/uc/04_agriculture__milking-robots.webp",
   "Agricultural drones":"images/uc/04_agriculture__agricultural-drones.webp",
+  "Robotic vertical farms":"images/uc/04_agriculture__robotic-vertical-farms.webp",
   "Harvest pickers & laser weeding":"images/uc/04_agriculture__harvest-pickers-laser-weeding.webp",
   "Aquaculture robots":"images/uc/04_agriculture__aquaculture-robots.webp",
   "Livestock welfare monitoring":"images/uc/04_agriculture__livestock-welfare-monitoring.webp",
@@ -1046,6 +1047,13 @@ const UC = [
     E("Laser weeding is the most commercialized; robotic fruit harvesting stays hard and mostly early-stage.","Laser-Unkraut am weitesten kommerzialisiert; robotische Fruchternte bleibt schwierig und meist früh."),
     E("Carbon Robotics; trade press","Carbon Robotics; Branchenpresse"),
     "note", E("fruit harvest: pilot","Fruchternte: Pilot")),
+  U(4,"OnePointOne, AutoStore, Plenty, AeroFarms","pilot",1,"nascent",
+    E("Robotic vertical farms","Vertikalfarmen mit Robotern"),
+    E("one pilot farm, about 1.8 t a month; sector hit by bankruptcies","eine Pilotfarm, rund 1,8 t im Monat; Branche von Pleiten getroffen"),
+    E("Opollo Farm near Phoenix: robots move crop bins through a storage cube; <b>about 4,000 lb of greens a month</b> from <b>1,000 sq ft</b>, harvest after <b>15 days</b>","Opollo Farm bei Phoenix: Roboter bewegen Pflanzkisten durch einen Lagerwürfel; <b>rund 1,8 t Grünzeug im Monat</b> auf <b>93 m²</b>, Ernte nach <b>15 Tagen</b>"),
+    E("Vertical farms grow leafy greens indoors in stacked layers under LED light, with software controlling light, water and climate. The newest version reuses warehouse robotics: at Opollo Farm in Avondale near Phoenix, OnePointOne and AutoStore grow herbs and greens in bins inside an AutoStore cube-storage grid. Robots move each bin to the right conditions while software monitors every plant and adjusts conditions in real time. The companies report harvests in as little as 15 days, about 4,000 lb (1.8 t) of produce a month from 1,000 sq ft and about 95% less water than field farming; the greens have been sold as Willo at Whole Foods stores in the Phoenix area since May 2025. It is a pilot, not yet commercially available, and won an RBR50 robotics award in May 2026. Read carefully: the figures come from the companies, and the sector has a hard record. AeroFarms filed for Chapter 11 in June 2023, Bowery Farming (over $700M raised) reportedly closed all its farms in November 2024, and Plenty (about $940M raised) filed for Chapter 11 in March 2025 to refocus on strawberries. The weak point is electricity: an industry report cited by Phoenix New Times puts vertical farms' energy use well above that of greenhouses.","Vertikalfarmen ziehen Blattgemüse in gestapelten Ebenen unter LED-Licht, Software regelt Licht, Wasser und Klima. Die neueste Variante nutzt Lagerroboter: In der Opollo Farm in Avondale bei Phoenix ziehen OnePointOne und AutoStore Kräuter und Salate in Kisten, die in einem AutoStore-Lagerwürfel stehen. Roboter bringen jede Kiste an den passenden Platz, Software überwacht jede Pflanze und passt die Bedingungen laufend an. Die Firmen melden Ernte nach 15 Tagen, rund 4.000 Pfund (1,8 t) Ertrag im Monat auf 93 m² und etwa 95 % weniger Wasser als im Feldanbau; das Grünzeug läuft seit Mai 2025 als Willo bei Whole Foods im Raum Phoenix. Die Anlage ist ein Pilot, noch nicht kommerziell zu kaufen, und erhielt im Mai 2026 den Robotik-Preis RBR50. Vorsicht beim Lesen: Die Zahlen stammen von den Firmen, und die Branche hat eine schwere Bilanz. AeroFarms beantragte im Juni 2023 Gläubigerschutz nach Chapter 11, Bowery Farming (über 700 Mio. USD eingesammelt) hat laut Berichten im November 2024 alle Farmen geschlossen, und Plenty (rund 940 Mio. USD eingesammelt) ging im März 2025 in Chapter 11, um sich auf Erdbeeren zu beschränken. Die Schwachstelle ist der Strom: Ein Branchenbericht, den Phoenix New Times zitiert, sieht den Energiebedarf von Vertikalfarmen deutlich über dem von Gewächshäusern."),
+    E("AutoStore (May 2025, May 2026); Phoenix New Times (May 2025); FreshPlaza (Nov 2024, Mar 2025); Food Dive (Jun 2023)","AutoStore (Mai 2025, Mai 2026); Phoenix New Times (Mai 2025); FreshPlaza (Nov. 2024, März 2025); Food Dive (Juni 2023)"),
+    "note", E("pilot; figures from the companies; several large farms failed","Pilot; Zahlen von den Firmen; mehrere große Farmen gescheitert")),
   U(4,"Stingray Marine, XpertSea (KAMPI), ReelData","prod",1,"steady",
     E("Aquaculture robots","Aquakultur-Roboter"),
     E("~3,000 lice lasers in about a quarter of Norway's fish farms","~3.000 Läuselaser in rund einem Viertel der norwegischen Fischfarmen"),
@@ -2545,6 +2553,7 @@ const UC = [
 
 // ---------- source URLs (keyed by English use-case name); verified July 2026 ----------
 const URLS = {
+  "Robotic vertical farms":"https://www.autostoresystem.com/news/autostore-onepointone-unveil-worlds-first-robotic-vertical-farm-utilizing-supplying-select-whole-foods-market-stores",
   "Autonomous cargo aircraft":"https://www.avweb.com/aviation-news/china-uncrewed-cargo-first-flight/",
   "AI fruit grading on packing lines":"https://www.tomra.com/food/tomra-food-technology/lucai",
   "Machine-learning avalanche forecasting":"https://nhess.copernicus.org/articles/25/3333/2025/",
@@ -2762,6 +2771,9 @@ const URLS = {
    n = Anzeigename wie im prov-Feld, u = offizielle Unternehmensseite.
    Jede URL wurde abgerufen und der Firma zugeordnet; ungeprueft = nicht aufgenommen. */
 const COMPANIES = {
+  "Robotic vertical farms":[
+    {n:"OnePointOne", u:"https://www.onepointone.com/"},
+    {n:"AutoStore", u:"https://www.autostoresystem.com/"}],
   "Autonomous cargo aircraft":[
     {n:"Reliable Robotics", u:"https://reliable.co/"}],
   "AI fruit grading on packing lines":[
@@ -3499,6 +3511,7 @@ for (const k in UI.en) if (UI.mn[k] === undefined) UI.mn[k] = UI.en[k];
    k: train = Training grosser Modelle, inf = Inferenz im Rechenzentrum,
       edge = Inferenz auf dem Geraet, sim = GPU-Simulation, sub = Substrat. */
 const COMPUTE = {
+  "Robotic vertical farms":[1, "edge"],
   "Autonomous cargo aircraft":[1, "edge"],
   "AI fruit grading on packing lines":[1, "edge"],
   "Machine-learning avalanche forecasting":[1, "inf"],
@@ -3704,6 +3717,7 @@ UC.forEach(function(x){ const c = COMPUTE[x.name.en]; x.ci = c?c[0]:1; x.ck = c?
    lernt oder entscheidet; Art "standard" = kein KI-Kern, zaehlt nicht.
    Ereignis und Quelle je Karte: startjahre_2026-11-02.md */
 const SINCE = {
+  "Robotic vertical farms":[2025, "pilot", "high"],
   "Autonomous cargo aircraft":[2023, "research", "high"],
   "AI fruit grading on packing lines":[2018, "commercial", "high"],
   "Machine-learning avalanche forecasting":[2020, "pilot", "high"],
@@ -4144,6 +4158,12 @@ CLUSTERS.forEach(function(c){
 
 // ---- use-case translations (keyed by English use-case name) ----
 const MN_UC = {
+  "Robotic vertical farms":{
+    name:"Роботтой босоо ферм",
+    glab:"нэг туршилтын ферм, сард 1.8 т орчим; салбарт дампуурал олон",
+    metric:"Финикс орчмын Opollo Farm: роботууд ургамлын хайрцгийг агуулахын шоо дотор зөөдөг; <b>93 м²</b> талбайгаас <b>сард 1.8 т орчим ногоо</b>, <b>15 хоногт</b> хураана",
+    detail:"Босоо ферм нь навчит ногоог LED гэрэл дор давхарласан тавиурт дотор тариалж, гэрэл, ус, уур амьсгалыг програм хангамжаар удирддаг. Хамгийн шинэ хувилбар нь агуулахын роботыг ашигладаг: Финиксийн ойролцоох Avondale дахь Opollo Farm-д OnePointOne, AutoStore хоёр AutoStore-ийн шоо хэлбэрийн агуулахад байрлах хайрцагт ногоо, ургамал тариалдаг. Роботууд хайрцаг бүрийг тохирох нөхцөлд зөөж, програм хангамж ургамал бүрийг хянан нөхцөлийг тасралтгүй тохируулдаг. Компаниуд 15 хоногт хураалт хийж, 93 м² талбайгаас сард 1.8 т орчим ургац авч, хээрийн тариалангаас 95%-иар бага ус зарцуулдаг гэж мэдээлдэг; ногоо 2025 оны 5-р сараас Финикс орчмын Whole Foods дэлгүүрт Willo нэрээр зарагдаж байна. Энэ нь туршилтын төсөл бөгөөд арилжаанд хараахан гараагүй, 2026 оны 5-р сард RBR50 роботын шагнал хүртсэн. Анхааралтай унших: тоо баримт нь компаниудаас ирсэн бөгөөд салбарын түүх хүнд. AeroFarms 2023 оны 6-р сард Chapter 11-ийн дагуу хамгаалалт хүссэн, Bowery Farming (700 сая ам.доллараас илүү татсан) 2024 оны 11-р сард бүх фермээ хаасан гэж мэдээлэгдсэн, Plenty (940 сая ам.доллар орчим татсан) 2025 оны 3-р сард Chapter 11-д орж, гүзээлзгэнэд төвлөрөхөөр болсон. Сул тал нь цахилгаан: Phoenix New Times-ийн иш татсан салбарын тайланд босоо фермийн эрчим хүчний хэрэглээ хүлэмжийнхээс хамаагүй өндөр гэжээ.",
+    flag:"туршилт; тоо нь компаниудаас; хэд хэдэн том ферм бүтэлгүйтсэн"},
   "Autonomous cargo aircraft":{
     name:"Автономит ачааны онгоц",
     glab:"зөвхөн анхны нислэгүүд; төлбөртэй ачаа хараахан тээгээгүй",
