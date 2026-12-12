@@ -613,6 +613,7 @@ const CARD_IMG = {
   "eVTOL / flying taxis":"images/uc/01_mobility_transport__evtol-flying-taxis.webp",
   "Autonomous ships":"images/uc/01_mobility_transport__autonomous-ships.webp",
   "Delivery & medical drones":"images/uc/01_mobility_transport__delivery-medical-drones.webp",
+  "Autonomous cargo aircraft":"images/uc/01_mobility_transport__autonomous-cargo-aircraft.webp",
   "Sidewalk delivery robots":"images/uc/01_mobility_transport__sidewalk-delivery-robots.webp",
   "Autonomous rail yards":"images/uc/01_mobility_transport__autonomous-rail-yards.webp",
   "Warehouse robots":"images/uc/02_warehouse_energy__warehouse-robots.webp",
@@ -880,6 +881,13 @@ const UC = [
     E("Zipline and Wing run large autonomous delivery networks; Zipline passed 2 million deliveries in January 2026 and expanded to Houston and Phoenix. For defibrillator drones the peer-reviewed Swedish real-life study (Lancet Digital Health, 2023) found the drone arrived before the ambulance in 67% of cases, by a median 3 min 14 s. Effect figures partly trial-based.","Zipline und Wing betreiben große autonome Liefernetze; Zipline überschritt im Januar 2026 2 Mio. Lieferungen und expandierte nach Houston und Phoenix. Für Defibrillator-Drohnen fand die begutachtete schwedische Realeinsatz-Studie (Lancet Digital Health, 2023): Die Drohne war in 67 % der Fälle vor dem Rettungswagen da, im Median 3 Min. 14 s früher. Effektzahlen teils aus Tests."),
     E("Zipline (Jan 2026); Wing; Karolinska Institutet / Lancet Digital Health (2023)","Zipline (Jan. 2026); Wing; Karolinska Institutet / Lancet Digital Health (2023)"),
     "note", E("effect partly trial-based","Effekt teils aus Tests")),
+  U(1,"Air White Whale, Tengden, Yi-Tong, Reliable Robotics","pilot",2,"nascent",
+    E("Autonomous cargo aircraft","Autonome Frachtflugzeuge"),
+    E("first flights only; no paid freight yet","erst Erstflüge; noch keine bezahlte Fracht"),
+    E("Air White Whale <b>W5000</b> (5 t payload) made its <b>first flight on 14 Nov 2026</b>; interest for <b>835 aircraft</b>, service planned from <b>end-2027</b>","Air White Whale <b>W5000</b> (5 t Nutzlast) absolvierte am <b>14.11.2026 den Erstflug</b>; Interesse für <b>835 Flugzeuge</b>, Betrieb ab <b>Ende 2027</b> geplant"),
+    E("Not parcel drones but full-size freight aircraft that fly regional routes by themselves under ground supervision and load standard air-cargo containers. China builds most of the prototypes. Air White Whale's W5000, a twin turboprop with 5 t payload and about 2,600 km range, completed a 30-minute first flight at Otog Front Banner airport in Inner Mongolia on 14 November 2026; according to the Changzhou city government it holds expressions of interest for 835 aircraft and targets commercial operations by end-2027, with certification still under way. Tengden's twin-engine transport UAV first flew in Zigong (Sichuan) in August 2024, built for routes of 600 to 1,800 km with 15-minute loading. Yi-Tong's TP1000 (1 t payload) first flew in Shandong in March 2025. In the US, Reliable Robotics flew a Cessna 208B Caravan with no one on board in November 2023; its system handles taxi, takeoff and landing while a pilot supervises from 50 miles away. Read carefully: no aircraft of this class flies paying freight yet; the 835 are expressions of interest, not firm orders, and the claimed cost cut of over 60% per tonne-kilometre is the maker's own figure.","Keine Paketdrohnen, sondern ausgewachsene Frachtflugzeuge, die Regionalstrecken unter Aufsicht vom Boden selbst fliegen und Standard-Luftfrachtcontainer laden. Die meisten Prototypen kommen aus China. Die W5000 von Air White Whale, ein zweimotoriges Turbopropflugzeug mit 5 t Nutzlast und rund 2.600 km Reichweite, absolvierte am 14. November 2026 auf dem Flugplatz Otog Front Banner in der Inneren Mongolei einen 30-minütigen Erstflug; laut Stadtregierung Changzhou liegen Interessensbekundungen für 835 Flugzeuge vor, kommerzieller Betrieb ist bis Ende 2027 geplant, die Zulassung läuft noch. Das zweimotorige Transport-UAV von Tengden flog erstmals im August 2024 in Zigong (Sichuan), ausgelegt für Strecken von 600 bis 1.800 km mit 15 Minuten Beladezeit. Der TP1000 von Yi-Tong (1 t Nutzlast) flog erstmals im März 2025 in Shandong. In den USA flog Reliable Robotics im November 2023 eine Cessna 208B Caravan ohne Menschen an Bord; das System übernimmt Rollen, Start und Landung, ein Pilot überwacht aus rund 80 km Entfernung. Vorsicht beim Lesen: Kein Flugzeug dieser Klasse fliegt bisher bezahlte Fracht; die 835 sind Interessensbekundungen, keine festen Bestellungen, und die behauptete Kostensenkung um über 60 % je Tonnenkilometer ist eine Angabe des Herstellers."),
+    E("AvWeb (Nov 2026); Global Times (Aug 2024); Xinhua via China Daily (Mar 2025); FlyingMag (Dec 2023)","AvWeb (Nov. 2026); Global Times (Aug. 2024); Xinhua über China Daily (März 2025); FlyingMag (Dez. 2023)"),
+    "note", E("test flights; orders are only expressions of interest","Testflüge; Bestellungen nur Interessensbekundungen")),
   U(1,"Starship, Serve Robotics","early",2,"steady",
     E("Sidewalk delivery robots","Gehweg-Lieferroboter"),
     E("10M+ deliveries cumulative","10 Mio+ Lieferungen kumuliert"),
@@ -2537,6 +2545,7 @@ const UC = [
 
 // ---------- source URLs (keyed by English use-case name); verified July 2026 ----------
 const URLS = {
+  "Autonomous cargo aircraft":"https://www.avweb.com/aviation-news/china-uncrewed-cargo-first-flight/",
   "AI fruit grading on packing lines":"https://www.tomra.com/food/tomra-food-technology/lucai",
   "Machine-learning avalanche forecasting":"https://nhess.copernicus.org/articles/25/3333/2025/",
   "AI sex-sorting of mosquitoes against dengue":"https://doi.org/10.1016/S2666-5247(23)00397-X",
@@ -2753,6 +2762,8 @@ const URLS = {
    n = Anzeigename wie im prov-Feld, u = offizielle Unternehmensseite.
    Jede URL wurde abgerufen und der Firma zugeordnet; ungeprueft = nicht aufgenommen. */
 const COMPANIES = {
+  "Autonomous cargo aircraft":[
+    {n:"Reliable Robotics", u:"https://reliable.co/"}],
   "AI fruit grading on packing lines":[
     {n:"TOMRA Food", u:"https://www.tomra.com/food"}],
   "Machine-learning avalanche forecasting":[
@@ -3488,6 +3499,7 @@ for (const k in UI.en) if (UI.mn[k] === undefined) UI.mn[k] = UI.en[k];
    k: train = Training grosser Modelle, inf = Inferenz im Rechenzentrum,
       edge = Inferenz auf dem Geraet, sim = GPU-Simulation, sub = Substrat. */
 const COMPUTE = {
+  "Autonomous cargo aircraft":[1, "edge"],
   "AI fruit grading on packing lines":[1, "edge"],
   "Machine-learning avalanche forecasting":[1, "inf"],
   "AI sex-sorting of mosquitoes against dengue":[1, "edge"],
@@ -3692,6 +3704,7 @@ UC.forEach(function(x){ const c = COMPUTE[x.name.en]; x.ci = c?c[0]:1; x.ck = c?
    lernt oder entscheidet; Art "standard" = kein KI-Kern, zaehlt nicht.
    Ereignis und Quelle je Karte: startjahre_2026-11-02.md */
 const SINCE = {
+  "Autonomous cargo aircraft":[2023, "research", "high"],
   "AI fruit grading on packing lines":[2018, "commercial", "high"],
   "Machine-learning avalanche forecasting":[2020, "pilot", "high"],
   "AI sex-sorting of mosquitoes against dengue":[2018, "pilot", "high"],
@@ -4131,6 +4144,12 @@ CLUSTERS.forEach(function(c){
 
 // ---- use-case translations (keyed by English use-case name) ----
 const MN_UC = {
+  "Autonomous cargo aircraft":{
+    name:"Автономит ачааны онгоц",
+    glab:"зөвхөн анхны нислэгүүд; төлбөртэй ачаа хараахан тээгээгүй",
+    metric:"Air White Whale <b>W5000</b> (5 т даац) <b>2026.11.14-нд анхны нислэгээ</b> хийсэн; <b>835 онгоцны</b> сонирхол, <b>2027 оны эцсээс</b> ашиглалтад оруулахаар төлөвлөж байна",
+    detail:"Илгээмжийн дрон биш, харин газраас хяналт дор бүс нутгийн чиглэлд өөрөө нисч, агаарын ачааны стандарт чингэлэг ачдаг бүрэн хэмжээний ачааны онгоц. Ихэнх прототипийг Хятад бүтээж байна. Air White Whale-ийн W5000 нь 5 т даацтай, 2,600 км орчим зайд нисэх хоёр хөдөлгүүрт турбопроп онгоц бөгөөд 2026 оны 11-р сарын 14-нд Өвөр Монголын Отог Өмнөд хошууны нисэх буудалд 30 минутын анхны нислэгээ хийсэн; Чанжоу хотын захиргааны мэдээлснээр 835 онгоцны сонирхлын мэдэгдэл авсан бөгөөд 2027 оны эцэс гэхэд арилжааны ашиглалт эхлүүлэхийг зорьж байна, гэрчилгээжүүлэлт үргэлжилж байна. Tengden-ийн хоёр хөдөлгүүрт тээврийн нисгэгчгүй онгоц 2024 оны 8-р сард Зигун (Сычуань)-д анх ниссэн бөгөөд 600-аас 1,800 км чиглэлд, 15 минутад ачаалахаар зохион бүтээгдсэн. Yi-Tong-ийн TP1000 (1 т даац) 2025 оны 3-р сард Шаньдунд анх ниссэн. АНУ-д Reliable Robotics 2023 оны 11-р сард хүнгүй Cessna 208B Caravan нисгэсэн; систем нь газраар явах, хөөрөх, буух үйлдлийг гүйцэтгэж, нисгэгч 80 км орчим зайнаас хянаж байв. Анхааралтай унших: энэ ангиллын аль ч онгоц төлбөртэй ачаа хараахан тээгээгүй; 835 нь хатуу захиалга биш, сонирхлын мэдэгдэл бөгөөд тонн-километр тутамд 60%-иас дээш зардал хэмнэнэ гэдэг нь үйлдвэрлэгчийн өөрийн тоо.",
+    flag:"туршилтын нислэг; захиалга нь зөвхөн сонирхлын мэдэгдэл"},
   "AI fruit grading on packing lines":{
     name:"Савлах шугам дээр жимсийг хиймэл оюунаар ангилах",
     glab:"2018 онд гарсан; 2025 он гэхэд 3,500 гаруй шугам зарагдсан (үйлдвэрлэгчийн)",
