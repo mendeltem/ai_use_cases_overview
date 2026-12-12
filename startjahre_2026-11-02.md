@@ -10,11 +10,11 @@ Grundlage des Diagramms „Wie die Use Cases über die Jahre gewachsen sind“ a
 - Die letzten Jahre sind untererfasst, weil das Board Belege verlangt und Belege oft erst Jahre später erscheinen.
 - Ereignisse und Anmerkungen stammen aus Rechercheberichten. Beleg „Suchauszug“ heißt: Die Originalseite wurde nicht vollständig gelesen.
 
-Gezählt: 188 Karten. Nicht gezählt: 26 Karten.
+Gezählt: 189 Karten. Nicht gezählt: 26 Karten.
 
 Ergänzt am 2026-11-17: drei neue Karten (Obstsortierung in Packhäusern, Lawinenwarnung mit ML, KI-Sortierung von Mücken gegen Dengue).
 
-Ergänzt am 2026-12-12: eine neue Karte (Autonome Frachtflugzeuge).
+Ergänzt am 2026-12-12: zwei neue Karten (Autonome Frachtflugzeuge, Vertikalfarmen mit Robotern).
 
 ## Gezählte Karten
 
@@ -208,6 +208,7 @@ Ergänzt am 2026-12-12: eine neue Karte (Autonome Frachtflugzeuge).
 | Agentic chip verification (EDA) | 2025 | Pilot | Schätzung | ChipStack-based agentic verification was evaluated at Tenstorrent and Altera before Cadence's commercial launch on 10 Feb 2026. | – | Inferred from card text only: three-month Tenstorrent evaluation reported at the 10 Feb 2026 launch (ChipStack acquired Nov 2025); exact start unknown. Cadence press release returned 403. Earlier ML in EDA is not agentic (Synopsys DSO.ai Mar 2020, VSO.ai Mar 2023 per Wikipedia); Synopsys AgentEngineer is 2026. |
 | Deep Loop Shaping for LIGO | 2025 | Forschung | Quelle geöffnet | DeepMind and LIGO researchers cut control noise in LIGO Livingston's most unstable feedback loop using an RL controller (Science). | [Quelle](https://deepmind.google/blog/using-ai-to-perceive-the-universe-in-greater-depth/) | Test date not stated; page dated 4 Sep 2025. Earlier machine-learning control at gravitational-wave detectors not checked (search quota exhausted). |
 | Smartwatch hypertension alerts | 2025 | kommerziell | Quelle geöffnet | Apple's ML-based Hypertension Notification Feature cleared by FDA on 11 September 2025. | [Quelle](https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250507.pdf) | FDA letter says cleared 11 Sep 2025; predicate was a Viz.ai software device, not a wearable. Earlier cuffless-BP wearables (Samsung, Huawei, Aktiia) not checked; they measure BP rather than alert on hypertension risk. |
+| Robotic vertical farms | 2025 | Pilot | Quelle geöffnet | OnePointOne and AutoStore began selling greens from the robotic Opollo Farm (Avondale, Arizona) at Whole Foods in May 2025; software monitors each plant and robots move the bins. | [Quelle](https://www.autostoresystem.com/news/autostore-onepointone-unveil-worlds-first-robotic-vertical-farm-utilizing-supplying-select-whole-foods-market-stores) | Earlier software-controlled vertical farms (Bowery, Plenty, AeroFarms) were not checked for an earlier start year. |
 
 ## Nicht gezählt (kein KI-Kern)
 

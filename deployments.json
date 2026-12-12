@@ -1,5 +1,5 @@
 {
-  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened).",
+  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened).",
   "use_cases": {
     "robotaxis-autonomous-driving": {
       "name": {
@@ -5563,6 +5563,34 @@
           "en": "In November 2023 Reliable Robotics flew a Cessna 208B Caravan with no one on board from here for about 12 minutes, FAA-approved, with a pilot supervising from 50 miles away.",
           "de": "Im November 2023 flog Reliable Robotics von hier eine Cessna 208B Caravan ohne Menschen an Bord, rund 12 Minuten, von der FAA genehmigt, überwacht von einem Piloten in rund 80 km Entfernung.",
           "src": "https://www.flyingmag.com/reliable-robotics-completes-historic-cargo-flight-with-no-one-on-board/",
+          "yr": "2023"
+        }
+      ]
+    },
+    "robotic-vertical-farms": {
+      "name": {
+        "en": "Robotic vertical farms",
+        "de": "Vertikalfarmen mit Robotern"
+      },
+      "places": [
+        {
+          "n": "Opollo Farm, Avondale, Arizona (OnePointOne, AutoStore)",
+          "c": "USA",
+          "la": 33.435,
+          "lo": -112.349,
+          "en": "Pilot vertical farm in an AutoStore cube-storage grid: robots move crop bins, software monitors each plant; about 4,000 lb of greens a month from 1,000 sq ft, sold as Willo at Whole Foods in the Phoenix area since May 2025 (company figures).",
+          "de": "Pilot-Vertikalfarm in einem AutoStore-Lagerwürfel: Roboter bewegen Pflanzkisten, Software überwacht jede Pflanze; rund 1,8 t Grünzeug im Monat auf 93 m², seit Mai 2025 als Willo bei Whole Foods im Raum Phoenix (Angaben der Firmen).",
+          "src": "https://www.phoenixnewtimes.com/restaurants/avondale-vertical-farm-grows-greens-inside-warehouse-21750103",
+          "yr": "2025"
+        },
+        {
+          "n": "AeroFarms, Danville, Virginia",
+          "c": "USA",
+          "la": 36.586,
+          "lo": -79.395,
+          "en": "AeroFarms filed for Chapter 11 in June 2023; it said its Danville farm, meant to be the most technologically advanced indoor aeroponic farm, kept growing at scale during the process.",
+          "de": "AeroFarms beantragte im Juni 2023 Gläubigerschutz nach Chapter 11; die Farm in Danville, die die technisch fortschrittlichste aeroponische Indoor-Farm werden sollte, lief laut Firma im Verfahren weiter.",
+          "src": "https://www.fooddive.com/news/aerofarms-files-chapter-11-bankruptcy-protection/652598/",
           "yr": "2023"
         }
       ]
