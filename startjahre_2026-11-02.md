@@ -10,11 +10,13 @@ Grundlage des Diagramms „Wie die Use Cases über die Jahre gewachsen sind“ a
 - Die letzten Jahre sind untererfasst, weil das Board Belege verlangt und Belege oft erst Jahre später erscheinen.
 - Ereignisse und Anmerkungen stammen aus Rechercheberichten. Beleg „Suchauszug“ heißt: Die Originalseite wurde nicht vollständig gelesen.
 
-Gezählt: 189 Karten. Nicht gezählt: 27 Karten.
+Gezählt: 190 Karten. Nicht gezählt: 27 Karten.
 
 Ergänzt am 2026-11-17: drei neue Karten (Obstsortierung in Packhäusern, Lawinenwarnung mit ML, KI-Sortierung von Mücken gegen Dengue).
 
 Ergänzt am 2026-12-12: zwei neue Karten (Autonome Frachtflugzeuge, Vertikalfarmen mit Robotern).
+
+Ergänzt am 2026-12-13: eine neue Karte (Wahrnehmung aus Hirnscans dekodieren).
 
 Ergänzt am 2026-12-14: eine neue Karte ohne KI-Kern (KV-Cache auf SSDs), daher nicht gezählt.
 
@@ -53,6 +55,7 @@ Ergänzt am 2026-12-14: eine neue Karte ohne KI-Kern (KV-Cache auf SSDs), daher 
 | Connectomics: AI reconstructs brains | 2007 | Forschung | Schätzung | Seung-lab researchers applied convolutional networks to neuron boundary detection in electron-microscopy images (ICCV 2007, recalled). | [Quelle](https://dspace.mit.edu/handle/1721.1/71217?show=full) | 2007 is from memory (Jain et al., ICCV), not verified. The URL shows Jain et al. CVPR 2010 on EM neurons; an MIT thesis says convolutional nets used about a decade. FlyWire/MICrONS are later. |
 | Data-center cooling | 2008 | Pilot | Suchauszug / datierter Bericht | Federspiel Controls (now Vigilent) self-learning wireless cooling control demonstrated at California Franchise Tax Board data center, Aug 2008-Apr 2009. | [Quelle](https://newscenter.lbl.gov/2009/10/12/energy-efficient-data-centers/) | Seen only in search summaries (the OSTI report page failed to load). Whether the 2008 system counts as machine learning rests partly on vendor claims. Google's neural-net PUE model (Gao, May 2014) and DeepMind recommendations (2016) are later; if only those count, year is 2014 or 2016. |
 | Welfare fraud risk scoring | 2008 | Produktion | Suchauszug / datierter Bericht | Dutch fraud-team projects used SyRI or precursor risk-profiling record linkage from 2008, before SyRI's 2014 legal basis. | [Quelle](https://biodiritto.org/ocmultibinary/download/4589/53571/1/ee2ce5d6e636f8e1bf4a1295d9c47e86/file/ECLI_NL_RBDHA_2020_1878.pdf) | Hague judgment: Waterproof record linkage 2005; 'black box' risk profiles until 2010; 22 projects 2008-2014 used SyRI or precursors; SyRI projects from 2015. MIT Tech Review says Amsterdam/Leiden 'Fraud Scorecard' dates from 'more than 20 years ago' (no year). Swedish model in use by 2016-17 (Lighthouse). |
+| Decoding perception from brain scans | 2008 | Forschung | Suchauszug | Kay et al. identified which natural image a person was viewing from fMRI with a learned receptive-field model (Nature, March 2008). | [Quelle](https://doi.org/10.1038/nature06713) | Year and title confirmed through the DOI record; the paper itself was not read. Earlier decoding of simple categories (2001-2005) was not checked. |
 | AI credit underwriting | 2009 | kommerziell | Suchauszug / datierter Bericht | ZestCash started lending; ZestFinance says it has used machine learning for underwriting since 2009. | [Quelle](https://www.businesswire.com/news/home/20170214005357/en/ZestFinance-) | Company claim; TechCrunch (2012) points to 2010-11. |
 | Bird-triggered turbine shutdown | 2009 | Pilot | Suchauszug / datierter Bericht | First DTBird unit went up on a Spanish wind turbine, March 2009; first sale early 2010. | [Quelle](https://www.dtbird.com/index.php/news/item/49-8th-anniversary-since-first-dtbird-installation-at-a-wind-turbine) | Vendor source. IdentiFlight's first deployment not found. |
 | Self-checkout loss prevention (vision AI) | 2009 | kommerziell | Suchauszug / datierter Bericht | StopLift's Scan-It-All video analysis flagged unscanned items at staffed and self-checkout lanes across US stores. | [Quelle](https://abcnews.com/blogs/technology/2012/04/self-checkout-gets-extra-set-of-eyes-with-video-software/) | Year inferred: ABC News (10 Apr 2012) says created 'nearly three years ago'; retailers not named. Dedicated Self-Checkout Accelerator introduced Feb 2014 (Retail Dive). Everseen's first deployment not found. |

@@ -36,6 +36,7 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-12 [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security/) (Mozilla)
 - 2026-12-13 [Amazon acquires Fauna Robotics and its approachable humanoid Sprout](https://thenextweb.com/news/amazon-acquires-fauna-robotics-and-its-approachable-humanoid-sprout) (TNW)
 - 2026-12-13 [Black Forest Labs acquires mimic robotics](https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics) (Black Forest Labs)
+- 2026-12-13 [Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI](https://github.com/facebookresearch/brain-perception-decoder) (Meta (GitHub))
 
 ## Open items: candidate news not yet added
 
@@ -241,6 +242,12 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "Black Forest Labs acquires mimic robotics",
    "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
    "feed": "Black Forest Labs"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
+   "url": "https://github.com/facebookresearch/brain-perception-decoder",
+   "feed": "Meta (GitHub)"
   }
  ],
  "candidates": [
