@@ -4,7 +4,7 @@ This file is the update log for the automated nightly maintenance of this site. 
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
 - Last nightly check: 2026-12-12
-- Last change to the page: 2026-12-12
+- Last change to the page: 2026-12-13
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -34,6 +34,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-11 [How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/) (AWS)
 - 2026-12-11 [How GUESS builds shoppable looks with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/) (AWS)
 - 2026-12-12 [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security/) (Mozilla)
+- 2026-12-13 [Amazon acquires Fauna Robotics and its approachable humanoid Sprout](https://thenextweb.com/news/amazon-acquires-fauna-robotics-and-its-approachable-humanoid-sprout) (TNW)
+- 2026-12-13 [Black Forest Labs acquires mimic robotics](https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics) (Black Forest Labs)
 
 ## Open items: candidate news not yet added
 
@@ -96,7 +98,7 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 <!-- state-json
 {
  "last_run": "2026-12-12",
- "last_update": "2026-12-12",
+ "last_update": "2026-12-13",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -227,6 +229,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
    "feed": "Mozilla"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Amazon acquires Fauna Robotics and its approachable humanoid Sprout",
+   "url": "https://thenextweb.com/news/amazon-acquires-fauna-robotics-and-its-approachable-humanoid-sprout",
+   "feed": "TNW"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Black Forest Labs acquires mimic robotics",
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "feed": "Black Forest Labs"
   }
  ],
  "candidates": [
