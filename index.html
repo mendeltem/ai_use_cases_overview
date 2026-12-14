@@ -522,7 +522,7 @@ const UI = {
     brCardK:"Sister page", brCardT:"The Nvidia ecosystem", brAtlasT:"Supply Atlas globe", brWikiT:"Background wiki",
     brCardS:"Valuation and quarterly figures for 66 listed companies along the supply chain: memory, foundry, packaging, power, cloud, application.",
     brCardG:"open →",
-    eyebrow:"AI Use Cases · As of 13 December 2026 · Maturity · Evidence · Growth",
+    eyebrow:"AI Use Cases · As of 14 December 2026 · Maturity · Evidence · Growth",
     h1a:"What AI is ", h1accent:"actually", h1b:" doing<br>in the real world",
     thesis:"From robots on the factory floor to agents in the back office — the concrete AI use cases that already run. Each rated on three axes: <strong>how far it runs</strong>, <strong>how solid the numbers are</strong>, and <strong>how fast it's growing</strong>.",
     distUC:"Use cases", distSolid:"Solidly evidenced", distMid:"Medium evidence", distThin:"Thin evidence", distGrow:"Fast-growing", distCl:"Clusters",
@@ -571,7 +571,7 @@ const UI = {
     brCardK:"Schwesterseite", brCardT:"Das Nvidia-Ökosystem", brAtlasT:"Supply-Atlas-Globus", brWikiT:"Hintergrund-Wiki",
     brCardS:"Bewertung und Quartalszahlen von 66 börsennotierten Firmen entlang der Lieferkette: Speicher, Fertigung, Packaging, Strom, Cloud, Anwendung.",
     brCardG:"öffnen →",
-    eyebrow:"KI-Use-Cases · Stand 13. Dezember 2026 · Reifegrad · Datenlage · Wachstum",
+    eyebrow:"KI-Use-Cases · Stand 14. Dezember 2026 · Reifegrad · Datenlage · Wachstum",
     h1a:"Was KI ", h1accent:"wirklich", h1b:" schon tut,<br>in der echten Welt",
     thesis:"Von Robotern in der Fabrik bis zu Agenten im Backoffice — die konkreten KI-Use-Cases, die real laufen. Jeder nach drei Achsen: <strong>wie weit er läuft</strong>, <strong>wie belastbar die Zahlen sind</strong> und <strong>wie schnell er wächst</strong>.",
     distUC:"Use Cases", distSolid:"Solide belegt", distMid:"Mittlere Datenlage", distThin:"Dünne Datenlage", distGrow:"Stark wachsend", distCl:"Cluster",
@@ -696,6 +696,7 @@ const CARD_IMG = {
   "Data-center cooling":"images/uc/11_the_city_s_background__data-center-cooling.webp",
   "HBM memory (the supercycle)":"images/uc/13_compute_energy_substrate__hbm-memory-the-supercycle.webp",
   "NAND flash & enterprise SSD":"images/uc/13_compute_energy_substrate__nand-flash-enterprise-ssd.webp",
+  "KV cache on SSDs":"images/uc/13_compute_energy_substrate__kv-cache-on-ssds.webp",
   "AI accelerators & custom silicon":"images/uc/13_compute_energy_substrate__ai-accelerators-custom-silicon.webp",
   "CoWoS / advanced packaging":"images/uc/13_compute_energy_substrate__cowos-advanced-packaging.webp",
   "Co-packaged optics (CPO)":"images/uc/13_compute_energy_substrate__co-packaged-optics-cpo.webp",
@@ -1710,6 +1711,13 @@ const UC = [
     E("The half of memory the board previously left out. Sandisk fiscal Q4 to 3 Jul 2026: $8,965M revenue, +51% QoQ, 84.6% GAAP gross margin, 78.5% operating margin — above SK Hynix. The company itself splits the sequential growth roughly one third volume, two thirds price. Datacenter revenue $2,977M, +103% QoQ. The balance sheet shows the contract structure that carries this: contract liabilities $849M current plus $393M non-current against $25M a year earlier, refund liabilities $1.5B, and $2.48B of prepayments and deposits under the new business-model agreements in the fiscal year. Micron's quarter to 28 May 2026 grew 346% YoY at an 80% operating margin. Kioxia reported its June quarter on 31 Jul 2026; not yet incorporated here.","Die Hälfte des Speichers, die auf dem Board bisher fehlte. Sandisk Fiskal-Q4 bis 3.7.2026: $8.965 Mio Umsatz, +51% QoQ, 84,6% GAAP-Bruttomarge, 78,5% operative Marge — über SK Hynix. Die Firma selbst zerlegt das sequenzielle Wachstum in etwa ein Drittel Menge, zwei Drittel Preis. Datacenter-Umsatz $2.977 Mio, +103% QoQ. Die Bilanz zeigt die tragende Vertragsstruktur: Vertragsverbindlichkeiten $849 Mio kurzfristig plus $393 Mio langfristig gegen $25 Mio im Vorjahr, Rückerstattungsverbindlichkeiten $1,5 Mrd, und $2,48 Mrd Anzahlungen und Einlagen aus den neuen Geschäftsmodellverträgen im Geschäftsjahr. Microns Quartal bis 28.5.2026 wuchs 346% YoY bei 80% operativer Marge. Kioxia meldete sein Juniquartal am 31.7.2026; hier noch nicht eingearbeitet."),
     E("Sandisk Q4 FY2026 release (5 Aug 2026); Micron SEC filings","Sandisk-Q4-FY2026-Release (5.8.2026); Micron-SEC-Filings"),
     "good", E("primary earnings + balance sheet","Primär-Earnings + Bilanz")),
+  U(13,"MiniMax MFlashKV, Moonshot AI Mooncake, DeepSeek 3FS","early",2,"strong",
+    E("KV cache on SSDs","KV-Cache auf SSDs"),
+    E("in production at Kimi (2024) and MiniMax (2026); open source","im Einsatz bei Kimi (2024) und MiniMax (2026); quelloffen"),
+    E("MiniMax: <b>1.39×</b> the throughput of all-HBM serving at 25 ms per token, with the history on <b>2 SSDs per GPU</b> (company paper)","MiniMax: <b>1,39-facher</b> Durchsatz gegenüber reinem HBM bei 25 ms je Token, die Historie auf <b>2 SSDs je GPU</b> (Firmenpaper)"),
+    E("Long agent sessions build up a large KV cache, the model's working memory of the conversation, and it no longer fits in GPU memory. The answer that reached production is a tier below HBM: the history sits on NVMe SSDs and only the blocks the next step needs are fetched. Moonshot AI's Mooncake, the serving platform behind the Kimi chatbot, pools DRAM and SSD across the GPU cluster; its FAST 2025 paper (best paper award) reports 115% and 107% more requests on A800 and H800 clusters. DeepSeek's open-source 3FS file system (February 2025) has a KV-cache mode on SSDs as a cheaper alternative to DRAM caching. MiniMax went furthest in December 2026: MFlashKV serves sparse attention straight from a pooled SSD tier, without a DRAM tier. The model is trained to pick the blocks it needs two layers ahead; at a 25 ms per-token target the paper reports 53.8K tokens/s against 38.8K with everything in HBM and 42.9K with a DRAM tier, using 32 SSDs for 16 GPUs. Caveats: the MiniMax figures are self-reported and not peer reviewed; the method needs a model trained for it; only the transport layer is open source; SSD wear is not discussed (estimate from the paper's own figures: about 4.5 TB written per SSD per day); the widely quoted '99.4% cheaper' is the ratio of two price labels in a figure (220 vs 1.25 USD per GB), not a measured saving. For the memory question: HBM per served token falls (capacity, not bandwidth), the DRAM tier for the KV cache goes away, NAND per GPU rises. High Bandwidth Flash, a stacked-NAND standard from Sandisk and SK hynix (specification August 2026, samples planned for 2027), targets the same gap but has no product yet.","Lange Agenten-Sitzungen bauen einen großen KV-Cache auf, das Arbeitsgedächtnis des Modells für das Gespräch, und der passt nicht mehr in den GPU-Speicher. Die Lösung, die in Produktion ging, ist eine Stufe unter dem HBM: Die Historie liegt auf NVMe-SSDs, geholt werden nur die Blöcke, die der nächste Schritt braucht. Mooncake von Moonshot AI, die Serving-Plattform hinter dem Chatbot Kimi, bündelt DRAM und SSD im GPU-Cluster; das Paper auf der FAST 2025 (Best Paper Award) berichtet 115 % und 107 % mehr Anfragen auf A800- und H800-Clustern. DeepSeeks quelloffenes Dateisystem 3FS (Februar 2025) hat einen KV-Cache-Modus auf SSDs als billigere Alternative zum Cache im DRAM. Am weitesten ging MiniMax im Dezember 2026: MFlashKV bedient Sparse Attention direkt aus einem gemeinsamen SSD-Pool, ohne DRAM-Stufe. Das Modell ist darauf trainiert, die nötigen Blöcke zwei Schichten im Voraus zu wählen; bei 25 ms je Token meldet das Paper 53,8 Tsd. Token/s gegen 38,8 Tsd. mit allem im HBM und 42,9 Tsd. mit DRAM-Stufe, mit 32 SSDs für 16 GPUs. Vorbehalte: Die MiniMax-Zahlen sind selbst berichtet und nicht begutachtet; das Verfahren braucht ein dafür trainiertes Modell; quelloffen ist nur die Transportschicht; der Verschleiß der SSDs wird nicht behandelt (Schätzung aus den Zahlen des Papers: etwa 4,5 TB Schreiblast je SSD und Tag); die viel zitierten '99,4 % billiger' sind das Verhältnis zweier Preisetiketten in einer Abbildung (220 gegen 1,25 USD je GB), keine gemessene Ersparnis. Für die Speicherfrage: HBM je ausgeliefertem Token sinkt (Kapazität, nicht Bandbreite), die DRAM-Stufe für den KV-Cache fällt weg, NAND je GPU steigt. High Bandwidth Flash, ein Standard für gestapeltes NAND von Sandisk und SK hynix (Spezifikation August 2026, Muster für 2027 geplant), zielt auf dieselbe Lücke, ist aber noch kein Produkt."),
+    E("MiniMax, MFlashKV paper and repo (Dec 2026); Qin et al., Mooncake (USENIX FAST 2025); DeepSeek 3FS (Feb 2025)","MiniMax, MFlashKV-Paper und Repo (Dez. 2026); Qin et al., Mooncake (USENIX FAST 2025); DeepSeek 3FS (Feb. 2025)"),
+    "note", E("MiniMax figures self-reported; needs a model trained for it","MiniMax-Zahlen selbst berichtet; Modell muss dafür trainiert sein")),
   U(13,"NVIDIA Rubin; TPU v7, Trainium3, MTIA","prod",3,"explosive",
     E("AI accelerators & custom silicon","KI-Beschleuniger & Custom-Silizium"),
     E("NVIDIA Q1 FY27 $81.6B (+85% YoY)","NVIDIA Q1 FY27 $81,6 Mrd (+85% YoY)"),
@@ -2553,6 +2561,7 @@ const UC = [
 
 // ---------- source URLs (keyed by English use-case name); verified July 2026 ----------
 const URLS = {
+  "KV cache on SSDs":"https://github.com/MiniMax-AI/mflashkv",
   "Robotic vertical farms":"https://www.autostoresystem.com/news/autostore-onepointone-unveil-worlds-first-robotic-vertical-farm-utilizing-supplying-select-whole-foods-market-stores",
   "Autonomous cargo aircraft":"https://www.avweb.com/aviation-news/china-uncrewed-cargo-first-flight/",
   "AI fruit grading on packing lines":"https://www.tomra.com/food/tomra-food-technology/lucai",
@@ -2771,6 +2780,10 @@ const URLS = {
    n = Anzeigename wie im prov-Feld, u = offizielle Unternehmensseite.
    Jede URL wurde abgerufen und der Firma zugeordnet; ungeprueft = nicht aufgenommen. */
 const COMPANIES = {
+  "KV cache on SSDs":[
+    {n:"MiniMax (MFlashKV)", u:"https://github.com/MiniMax-AI/mflashkv"},
+    {n:"Moonshot AI (Mooncake)", u:"https://github.com/kvcache-ai/Mooncake"},
+    {n:"DeepSeek (3FS)", u:"https://github.com/deepseek-ai/3FS"}],
   "Robotic vertical farms":[
     {n:"OnePointOne", u:"https://www.onepointone.com/"},
     {n:"AutoStore", u:"https://www.autostoresystem.com/"}],
@@ -3513,6 +3526,7 @@ for (const k in UI.en) if (UI.mn[k] === undefined) UI.mn[k] = UI.en[k];
    k: train = Training grosser Modelle, inf = Inferenz im Rechenzentrum,
       edge = Inferenz auf dem Geraet, sim = GPU-Simulation, sub = Substrat. */
 const COMPUTE = {
+  "KV cache on SSDs":[0, "sub"],
   "Robotic vertical farms":[1, "edge"],
   "Autonomous cargo aircraft":[1, "edge"],
   "AI fruit grading on packing lines":[1, "edge"],
@@ -3719,6 +3733,7 @@ UC.forEach(function(x){ const c = COMPUTE[x.name.en]; x.ci = c?c[0]:1; x.ck = c?
    lernt oder entscheidet; Art "standard" = kein KI-Kern, zaehlt nicht.
    Ereignis und Quelle je Karte: startjahre_2026-11-02.md */
 const SINCE = {
+  "KV cache on SSDs":[2024, "standard", "medium"],
   "Robotic vertical farms":[2025, "pilot", "high"],
   "Autonomous cargo aircraft":[2023, "research", "high"],
   "AI fruit grading on packing lines":[2018, "commercial", "high"],
@@ -4160,6 +4175,12 @@ CLUSTERS.forEach(function(c){
 
 // ---- use-case translations (keyed by English use-case name) ----
 const MN_UC = {
+  "KV cache on SSDs":{
+    name:"SSD дээрх KV-кэш",
+    glab:"Kimi (2024), MiniMax (2026)-д ашиглалтад; нээлттэй эх",
+    metric:"MiniMax: токен тутамд 25 мс-ийн зорилтод бүх зүйлийг HBM-д хадгалсан үйлчилгээнээс <b>1.39 дахин</b> их дамжуулалт, түүхийг <b>GPU тутамд 2 SSD</b> дээр хадгална (компанийн өгүүлэл)",
+    detail:"Агентын урт сессүүд том KV-кэш буюу ярианы талаарх загварын ажлын санах ойг хуримтлуулдаг бөгөөд энэ нь GPU-ийн санах ойд багтахаа больсон. Үйлдвэрлэлд нэвтэрсэн шийдэл бол HBM-ээс доогуур давхарга: түүх NVMe SSD дээр хадгалагдаж, дараагийн алхамд хэрэгтэй блокуудыг л татаж авдаг. Kimi чатботын ард ажилладаг Moonshot AI-ийн Mooncake платформ GPU кластерын DRAM ба SSD-г нэгтгэдэг; FAST 2025-ийн өгүүлэл (шилдэг өгүүллийн шагнал) A800, H800 кластер дээр 115%, 107%-иар илүү хүсэлт боловсруулсныг мэдээлсэн. DeepSeek-ийн нээлттэй эхийн 3FS файлын систем (2025 оны 2-р сар) DRAM кэшээс хямд хувилбар болгон SSD дээрх KV-кэшийн горимтой. Хамгийн хол явсан нь MiniMax (2026 оны 12-р сар): MFlashKV нь sparse attention-ыг DRAM давхаргагүйгээр нэгдсэн SSD сангаас шууд үйлчилдэг. Загвар нь хэрэгтэй блокуудаа хоёр давхаргын өмнө сонгохоор сургагдсан; токен тутамд 25 мс-ийн зорилтод өгүүлэл секундэд 53.8 мянган токен гэж мэдээлсэн бол бүгдийг HBM-д хадгалахад 38.8 мянга, DRAM давхаргатай үед 42.9 мянга байсан; туршилтад 16 GPU-д 32 SSD ашигласан. Анхааралтай унших: MiniMax-ийн тоо өөрсдөө мэдээлсэн, хөндлөнгийн хяналт хийгдээгүй; арга нь тусгайлан сургасан загвар шаарддаг; зөвхөн дамжуулах давхарга нээлттэй эх; SSD-ийн элэгдлийг авч үзээгүй (өгүүллийн тооноос хийсэн тооцоо: SSD тутамд өдөрт 4.5 ТБ орчим бичилт); олон иш татсан '99.4%-иар хямд' гэдэг нь зураг дээрх хоёр үнийн шошгоны харьцаа (ГБ тутамд 220 ба 1.25 ам.доллар), хэмжсэн хэмнэлт биш. Санах ойн асуултад: үйлчилсэн токен тутамд HBM буурна (багтаамж, зурвасын өргөн биш), KV-кэшийн DRAM давхарга алга болно, GPU тутамд NAND өснө. Sandisk, SK hynix-ийн давхарласан NAND стандарт болох High Bandwidth Flash (тодорхойлолт 2026 оны 8-р сар, дээжийг 2027 онд төлөвлөсөн) мөн энэ цоорхойг онилж байгаа ч бүтээгдэхүүн хараахан алга.",
+    flag:"MiniMax-ийн тоо өөрсдөө мэдээлсэн; тусгайлан сургасан загвар шаардана"},
   "Robotic vertical farms":{
     name:"Роботтой босоо ферм",
     glab:"нэг туршилтын ферм, сард 1.8 т орчим; салбарт дампуурал олон",
