@@ -10,11 +10,13 @@ Grundlage des Diagramms „Wie die Use Cases über die Jahre gewachsen sind“ a
 - Die letzten Jahre sind untererfasst, weil das Board Belege verlangt und Belege oft erst Jahre später erscheinen.
 - Ereignisse und Anmerkungen stammen aus Rechercheberichten. Beleg „Suchauszug“ heißt: Die Originalseite wurde nicht vollständig gelesen.
 
-Gezählt: 189 Karten. Nicht gezählt: 26 Karten.
+Gezählt: 189 Karten. Nicht gezählt: 27 Karten.
 
 Ergänzt am 2026-11-17: drei neue Karten (Obstsortierung in Packhäusern, Lawinenwarnung mit ML, KI-Sortierung von Mücken gegen Dengue).
 
 Ergänzt am 2026-12-12: zwei neue Karten (Autonome Frachtflugzeuge, Vertikalfarmen mit Robotern).
+
+Ergänzt am 2026-12-14: eine neue Karte ohne KI-Kern (KV-Cache auf SSDs), daher nicht gezählt.
 
 ## Gezählte Karten
 
@@ -234,6 +236,7 @@ Ergänzt am 2026-12-12: zwei neue Karten (Autonome Frachtflugzeuge, Vertikalfarm
 | EU digital battery passport | 2023 | kein KI-Kern | Suchauszug / datierter Bericht | Global Battery Alliance launched Battery Passport proof-of-concept pilots with Audi, Tesla and others at Davos, 18 Jan 2023. | [Quelle](https://www.globalbattery.org/battery-passport-poc-pilots/) | Prototype passports used partly example data (search summary). Battery Pass consortium demonstrator 26 Mar 2024; Volvo EX90 first commercial passport Jun 2024. |
 | Satellite direct-to-device link | 2023 | kein KI-Kern | Quelle geöffnet | Lynk and Palau's PNCC began beta satellite-to-phone SMS service for mobile subscribers on 21 June 2023. | [Quelle](https://lynk.world/?p=845) | Dated ordinary-phone direct-to-cell. Special-hardware satellite messaging started earlier (Huawei Mate 50, Apple iPhone 14, 2022, per Wikipedia). Lynk's orbit-to-phone SMS test was Feb 2020; Starlink's test 8 Jan 2024. Lynk claims are company-reported. |
 | Data-center power & the grid | 2024 | kein KI-Kern | Suchauszug / datierter Bericht | xAI's Colossus AI data center in Memphis ran on temporary on-site gas turbines from 2024 because grid capacity was limited. | [Quelle](https://en.wikipedia.org/wiki/Colossus_(supercomputer)) | Wikipedia: Colossus operational Jul-Sep 2024, temporary turbines deployed, install date not stated. Interpretation-dependent: earlier on-site gas power for non-AI data centers and gas-flare compute (Crusoe, memory) not checked. |
+| KV cache on SSDs | 2024 | kein KI-Kern | Suchauszug / datierter Bericht | Moonshot AI described Mooncake, the serving platform of the Kimi chatbot with a KV cache pooled across DRAM and SSD, in July 2024 (arXiv 2407.00079); best paper at USENIX FAST 2025. | [Quelle](https://github.com/kvcache-ai/Mooncake) | Start of Kimi's SSD tier in production not published; year = first public description. MiniMax MFlashKV (Dec 2026) serves decoding straight from SSDs without a DRAM tier. |
 | Model Context Protocol (MCP) | 2024 | kein KI-Kern | Quelle geöffnet | Anthropic released MCP on 25 Nov 2024; Block and Apollo had already integrated it into their systems. | [Quelle](https://www.anthropic.com/news/model-context-protocol) |  |
 | Agent payments (AP2, ACP) | 2025 | kein KI-Kern | Quelle geöffnet | OpenAI and Stripe launched ACP with live Instant Checkout in ChatGPT for US Etsy purchases on 29 Sep 2025. | [Quelle](https://stripe.com/newsroom/news/stripe-openai-instant-checkout) | AP2 announced 16 Sep 2025 (card text). Skyfire launched an agent-payments network in beta on 21 Aug 2024: VentureBeat shows no live customers, a Decrypt summary mentions a few; unresolved, not counted. |
 | Agent-to-agent protocol (A2A) | 2025 | kein KI-Kern | Suchauszug / datierter Bericht | Google launched the A2A agent protocol in April 2025 with 50+ partners; Linux Foundation took it over 23 Jun 2025. | [Quelle](https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents) | Year bounded by protocol creation (April 2025); Linux Foundation release does not confirm shipping deployments by named firms, only Cisco integration work. Announcement date 9 Apr 2025 seen only in a search summary. |
