@@ -10,7 +10,7 @@ Grundlage des Diagramms „Wie die Use Cases über die Jahre gewachsen sind“ a
 - Die letzten Jahre sind untererfasst, weil das Board Belege verlangt und Belege oft erst Jahre später erscheinen.
 - Ereignisse und Anmerkungen stammen aus Rechercheberichten. Beleg „Suchauszug“ heißt: Die Originalseite wurde nicht vollständig gelesen.
 
-Gezählt: 190 Karten. Nicht gezählt: 27 Karten.
+Gezählt: 191 Karten. Nicht gezählt: 27 Karten.
 
 Ergänzt am 2026-11-17: drei neue Karten (Obstsortierung in Packhäusern, Lawinenwarnung mit ML, KI-Sortierung von Mücken gegen Dengue).
 
@@ -19,6 +19,8 @@ Ergänzt am 2026-12-12: zwei neue Karten (Autonome Frachtflugzeuge, Vertikalfarm
 Ergänzt am 2026-12-13: eine neue Karte (Wahrnehmung aus Hirnscans dekodieren).
 
 Ergänzt am 2026-12-14: eine neue Karte ohne KI-Kern (KV-Cache auf SSDs), daher nicht gezählt.
+
+Ergänzt am 2026-12-15: eine neue Karte (KI in Kernkraftwerken).
 
 ## Gezählte Karten
 
@@ -208,6 +210,7 @@ Ergänzt am 2026-12-14: eine neue Karte ohne KI-Kern (KV-Cache auf SSDs), daher 
 | Deep research / knowledge | 2024 | kommerziell | Quelle geöffnet | Google launched Deep Research in Gemini Advanced (11 Dec 2024): multi-step web research producing cited reports. | [Quelle](https://blog.google/products/gemini/google-gemini-deep-research/) | Dated as agentic deep-research products. Single-step cited answer engines (e.g. Perplexity, card provider) predate it but were not dated; OpenAI Deep Research (card leader) came later. |
 | Facade & window cleaning robots | 2024 | Produktion | Suchauszug / datierter Bericht | Skyline's vision-guided Ozmo began full-time work on a Manhattan tower, Aug 2024. | [Quelle](https://www.therobotreport.com/skyline-robotics-deploys-ozmo-window-cleaning-robot-new-york-city/) | Earlier beta tests in NYC and Tel Aviv are undated. SkyBot (2001) did not use vision. |
 | ML anomaly triggers at the LHC | 2024 | Produktion | Quelle geöffnet | CMS integrated the AXOL1TL anomaly-detection autoencoder into its Level-1 trigger on FPGAs for 2024 LHC data-taking. | [Quelle](https://repository.cern/records/41mt0-3w586) | CERN record says 'since 2024'; May 2024 from search summary and earlier notes. ATLAS anomaly triggers (GELATO) 2025/2026. Non-anomaly ML at triggers not checked. |
+| AI in nuclear power plants | 2025 | Produktion | Suchauszug / datierter Bericht | PG&E began a phased rollout of Atomic Canyon's Neutron Enterprise generative document search at Diablo Canyon in July 2025; open to all 1,300 staff by autumn 2025. | [Quelle](https://www.world-nuclear-news.org/articles/ai-solution-deployed-at-diablo-canyon-in-nuclear-industry-first) | Announced November 2024. Earlier ML for equipment monitoring at nuclear plants is likely but was not researched. |
 | AI in schools nationwide (Estonia AI Leap) | 2025 | Pilot | Quelle geöffnet | Estonia's AI Leap started with national teacher training in August 2025; students get the AI tutor app from January 2026. | [Quelle](https://e-estonia.com/wp-content/uploads/factsheet_ai_leap_1_04_26.pdf) | Student access only from Jan 2026; 2025 rests on teacher training and pilot-year start. Other national rollouts not checked. |
 | AI log grading with CT and X-ray | 2025 | Produktion | Suchauszug / datierter Bericht | Sweden's Biometria approved MiCROTEC neural-network log species recognition for payment grading in March 2025, after tests at SCA Bollsta. | [Quelle](https://www.woodandpanel.com/woodnews/article/microtec-achieves-swedens-first-official-type-approval-for-log-species-recognition/) | Regulatory approval used as best evidence found; real use started earlier (tests at SCA before approval), start of AI log scanning in sawmills not found. |
 | Agentic chip verification (EDA) | 2025 | Pilot | Schätzung | ChipStack-based agentic verification was evaluated at Tenstorrent and Altera before Cadence's commercial launch on 10 Feb 2026. | – | Inferred from card text only: three-month Tenstorrent evaluation reported at the 10 Feb 2026 launch (ChipStack acquired Nov 2025); exact start unknown. Cadence press release returned 403. Earlier ML in EDA is not agentic (Synopsys DSO.ai Mar 2020, VSO.ai Mar 2023 per Wikipedia); Synopsys AgentEngineer is 2026. |

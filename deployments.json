@@ -1,5 +1,5 @@
 {
-  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened).",
+  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened). Card \"AI in nuclear power plants\" added 2026-12-15 (sources from search excerpts; pages not opened, hosts blocked in this environment).",
   "use_cases": {
     "robotaxis-autonomous-driving": {
       "name": {
@@ -1715,6 +1715,24 @@
           "de": "Der Übertragungsnetzbetreiber 50Hertz nutzt seit Dezember 2019 ein neuronales Netz zur Day-Ahead-Prognose der Netzverluste; diese kosten rund 70 Mio. € pro Jahr.",
           "src": "https://innovation.eliagroup.eu/projects/using-artificial-intelligence-to-reduce-the-cost-of-transmission-losses",
           "yr": "2023"
+        }
+      ]
+    },
+    "ai-in-nuclear-power-plants": {
+      "name": {
+        "en": "AI in nuclear power plants",
+        "de": "KI in Kernkraftwerken"
+      },
+      "places": [
+        {
+          "n": "Diablo Canyon Power Plant, Avila Beach, California",
+          "c": "USA",
+          "la": 35.212,
+          "lo": -120.854,
+          "en": "PG&E rolled out Atomic Canyon's Neutron Enterprise, a generative search over the plant's records, from July 2025; by autumn 2025 all 1,300 staff could use it. First on-site generative AI at a US nuclear plant.",
+          "de": "PG&E führte ab Juli 2025 Neutron Enterprise von Atomic Canyon ein, eine generative Suche über die Werksunterlagen; seit Herbst 2025 können alle 1.300 Beschäftigten es nutzen. Erste generative KI direkt in einem US-Kernkraftwerk.",
+          "src": "https://www.world-nuclear-news.org/articles/ai-solution-deployed-at-diablo-canyon-in-nuclear-industry-first",
+          "yr": "2025"
         }
       ]
     },
