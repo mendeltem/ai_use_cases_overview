@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-12
-- Last change to the page: 2026-12-13
+- Last nightly check: 2026-12-15
+- Last change to the page: 2026-12-15
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -37,6 +37,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-13 [Amazon acquires Fauna Robotics and its approachable humanoid Sprout](https://thenextweb.com/news/amazon-acquires-fauna-robotics-and-its-approachable-humanoid-sprout) (TNW)
 - 2026-12-13 [Black Forest Labs acquires mimic robotics](https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics) (Black Forest Labs)
 - 2026-12-13 [Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI](https://github.com/facebookresearch/brain-perception-decoder) (Meta (GitHub))
+- 2026-12-15 [How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex/) (OpenAI)
+- 2026-12-15 [At CodeRabbit, a designer turns ideas into software with Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex/) (OpenAI)
 
 ## Open items: candidate news not yet added
 
@@ -59,7 +61,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-10 [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai/): fits card 'Protein folding / biology' (0.9); status research; outcome: GPT-6.2 Astra's corrected half-map resolutions were within 0.1 Å of deposited resolutions on three standard specimens an
 - 2026-12-10 [From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore](https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/): new use case: AI agent governance; status pilot; outcome: The prototype counted as done only when all 11 checks passed.
 - 2026-12-11 [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/): fits card 'Grid operation & load forecasting' (0.9); status research; outcome: CANOS-PST cut total line overloads by 31% and CANOS-Switch cuts overloads by 21% in simulations.
-- 2026-12-10 [AlphaFold Kinome: mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/): fits card 'Protein folding / biology' (0.9); status released; outcome (company claim, from search excerpts only): AlphaFold 3 fine-tuned with LoRA adapters on a frozen trunk ranks kinases for phosphosites, a known kinase in its top 12 of 372 candidates on average; 154.7 million kinase-site pairs across six species, added to the AlphaFold Database (CC-BY-NC). Not added yet: page not opened and link not checked (host blocked in this environment, 2026-12-13)
+- 2026-12-14 [How EchoStar put AI in every employee’s hands with AWS Quick](https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/): new use case: Enterprise-wide AI assistant deployment; status production; outcome: Deployed AWS Quick to more than 8,000 employees in Q3 2026 with high employee satisfaction and daily productivity gains.
+- 2026-12-14 [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api/): new use case: AI liability insurance for agents; status pilot; outcome: Ollive's system, built with the Decisions API, was 8% more accurate in that test.
 
 ## Update procedure
 
@@ -98,8 +101,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-12",
- "last_update": "2026-12-13",
+ "last_run": "2026-12-15",
+ "last_update": "2026-12-15",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -248,6 +251,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
    "url": "https://github.com/facebookresearch/brain-perception-decoder",
    "feed": "Meta (GitHub)"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex/",
+   "feed": "OpenAI"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/",
+   "feed": "OpenAI"
   }
  ],
  "candidates": [
@@ -364,6 +379,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "Easing power grid congestion",
    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "note": "fits card 'Grid operation & load forecasting' (0.9); status research; outcome: CANOS-PST cut total line overloads by 31% and CANOS-Switch cuts overloads by 21% in simulations."
+  },
+  {
+   "date": "2026-12-14",
+   "title": "How EchoStar put AI in every employee’s hands with AWS Quick",
+   "url": "https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/",
+   "note": "new use case: Enterprise-wide AI assistant deployment; status production; outcome: Deployed AWS Quick to more than 8,000 employees in Q3 2026 with high employee satisfaction and daily productivity gains."
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api/",
+   "note": "new use case: AI liability insurance for agents; status pilot; outcome: Ollive's system, built with the Decisions API, was 8% more accurate in that test."
   }
  ]
 }
