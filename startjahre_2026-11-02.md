@@ -10,7 +10,7 @@ Grundlage des Diagramms „Wie die Use Cases über die Jahre gewachsen sind“ a
 - Die letzten Jahre sind untererfasst, weil das Board Belege verlangt und Belege oft erst Jahre später erscheinen.
 - Ereignisse und Anmerkungen stammen aus Rechercheberichten. Beleg „Suchauszug“ heißt: Die Originalseite wurde nicht vollständig gelesen.
 
-Gezählt: 191 Karten. Nicht gezählt: 27 Karten.
+Gezählt: 192 Karten. Nicht gezählt: 27 Karten.
 
 Ergänzt am 2026-11-17: drei neue Karten (Obstsortierung in Packhäusern, Lawinenwarnung mit ML, KI-Sortierung von Mücken gegen Dengue).
 
@@ -20,7 +20,7 @@ Ergänzt am 2026-12-13: eine neue Karte (Wahrnehmung aus Hirnscans dekodieren).
 
 Ergänzt am 2026-12-14: eine neue Karte ohne KI-Kern (KV-Cache auf SSDs), daher nicht gezählt.
 
-Ergänzt am 2026-12-15: eine neue Karte (KI in Kernkraftwerken).
+Ergänzt am 2026-12-15: zwei neue Karten (KI in Kernkraftwerken, Schiffswartung & Rumpfpflege).
 
 ## Gezählte Karten
 
@@ -169,6 +169,7 @@ Ergänzt am 2026-12-15: eine neue Karte (KI in Kernkraftwerken).
 | Offshore asset integrity | 2020 | Produktion | Suchauszug / datierter Bericht | Equinor says AI predictive maintenance on offshore rotating machines has created value since 2020. | [Quelle](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million) | Page only says value 'since 2020'; programme may start earlier. BP/GE SmartSignal and Shell/C3 AI (about 2018) are likely earlier; not verified. |
 | Protein folding / biology | 2020 | Pilot | Quelle geöffnet | DeepMind released AlphaFold structure predictions for SARS-CoV-2 proteins (4 Mar 2020); later compared with experimental ORF3a structure. | [Quelle](https://deepmind.google/blog/computational-predictions-of-protein-structures-associated-with-covid-19/) | AlphaFold 1 at CASP13 (2018) was a competition, not counted. Earlier ML structure tools (e.g. deep-learning contact prediction) and AlphaFold DB (2021) not checked/dated. |
 | Revenue cycle & prior authorization | 2020 | Pilot | Suchauszug / datierter Bericht | Nym Health piloted autonomous AI medical coding at Geisinger in 2020, then rolled it out to nine emergency departments. | [Quelle](https://nym.health/press-release/geisinger-partners-with-nym-health-to-launch-autonomous-coding-technology/) | Release dated 18 Nov 2020 cites a pilot 'earlier this year'. Older NLP-based computer-assisted coding (2000s, memory only) predates; first production years of Fathom and CodaMetrix not found; Cohere Health prior auth pitched to payers 2020 (search summary). |
+| Ship maintenance & hull care | 2020 | Produktion | Suchauszug / datierter Bericht | An LNG tanker of the Japanese operator MMS started using Wärtsilä Expert Insight (AI anomaly detection on engine data, checked by Wärtsilä engineers) for its 2-stroke main engines in 2020. | [Quelle](https://www.wartsila.com/insights/case-study/mms-co-ltd) | Year from Wärtsilä case study (search excerpt). Jotun HullSkater also launched 2020 but is remote-controlled robotics. |
 | Aerial detection of undeclared pools | 2021 | Pilot | Suchauszug / datierter Bericht | DGFiP tested AI aerial-image pool detection ('Foncier innovant', with Capgemini and Google) in nine French departments in 2021. | [Quelle](https://www.banquedesterritoires.fr/la-detection-par-intelligence-artificielle-des-piscines-non-declarees-va-etre-generalisee) | Year inferred: article dated 29 Aug 2022 says tested 'since last year' on nine departments. Regular operation from June 2024. Earlier AI pool detection in other countries not checked. |
 | Neural-network hearing aids | 2021 | kommerziell | Suchauszug / datierter Bericht | Oticon launched Oticon More, marketed as the first hearing aid with an on-board deep neural network (January 2021). | [Quelle](https://hearinghealthmatters.org/hearingnewswatch/2021/oticon-more-deep-neural-network-learning-hearing-aids/) | Vendor 'first' claim without independent check; from search summary. Phonak Sphere Infinio is Aug 2024 (card notes). Earlier ML-based hearing aids (Widex, Whisper) not checked. |
 | Pharma in-house AI factories | 2021 | Produktion | Schätzung | Recursion built BioHive-1, an on-premises NVIDIA GPU supercomputer it owns and operates (build year not verified). | [Quelle](https://www.recursion.com/news/recursion-partners-with-nvidia-in-groundbreaking-collaboration) | Verified only that BioHive-1 existed by 12 Jul 2023 (Recursion post); 2021 is recollection. Recursion is a biotech, not incumbent pharma. Lilly (2026) and Roche (2026) are card leaders. |
