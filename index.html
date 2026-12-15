@@ -612,6 +612,7 @@ const CARD_IMG = {
   "Autonomous trucks":"images/uc/01_mobility_transport__autonomous-trucks.webp",
   "eVTOL / flying taxis":"images/uc/01_mobility_transport__evtol-flying-taxis.webp",
   "Autonomous ships":"images/uc/01_mobility_transport__autonomous-ships.webp",
+  "Ship maintenance & hull care":"images/uc/01_mobility_transport__ship-maintenance-hull-care.webp",
   "Delivery & medical drones":"images/uc/01_mobility_transport__delivery-medical-drones.webp",
   "Autonomous cargo aircraft":"images/uc/01_mobility_transport__autonomous-cargo-aircraft.webp",
   "Sidewalk delivery robots":"images/uc/01_mobility_transport__sidewalk-delivery-robots.webp",
@@ -877,6 +878,14 @@ const UC = [
     E("Yara Birkeland, the electric container ship built to sail without crew, still sailed with three crew in 2024; its autonomy trial was extended to early 2026 over technical and regulatory delays. Kongsberg supplies the autonomy stack. Japan is further ahead: the Nippon Foundation's MEGURI2040 programme has had four vessels (Genbu, Olympia Dream Seto, Hokuren Maru No. 2, Mikage) in Level-4 autonomous commercial service since March 2026. Still a handful of vessels, not a fleet.","Yara Birkeland, das elektrische Containerschiff, das ohne Besatzung fahren soll, fuhr 2024 noch mit drei Mann an Bord; der Autonomie-Test wurde wegen technischer und regulatorischer Verzögerungen bis Anfang 2026 verlängert. Kongsberg liefert die Autonomie. Japan ist weiter: Im Programm MEGURI2040 der Nippon Foundation sind seit März 2026 vier Schiffe (Genbu, Olympia Dream Seto, Hokuren Maru No. 2, Mikage) im kommerziellen autonomen Level-4-Betrieb. Noch wenige Schiffe, keine Flotte."),
     E("Yara (2024); Kongsberg Maritime; Nippon Foundation (Mar 2026)","Yara (2024); Kongsberg Maritime; Nippon Foundation (März 2026)"),
     "note", E("few vessels","wenige Schiffe")),
+  U(1,"Wärtsilä (Expert Insight); Jotun with Kongsberg (HullSkater); NYK, MSC","early",1,"steady",
+    E("Ship maintenance & hull care","Schiffswartung & Rumpfpflege"),
+    E("engine anomaly detection and hull robots; bunkering still research","Anomalieerkennung an Motoren und Rumpfroboter; Bunkern noch Forschung"),
+    E("Wärtsilä's AI engine monitoring used by crews on <b>~300 vessels</b>; Jotun says every <b>$1</b> in hull-cleaning robots saves <b>&gt;$3</b> in fuel (both vendor figures)","Wärtsiläs KI-Motorüberwachung auf <b>~300 Schiffen</b> im Einsatz; Jotun gibt an, jeder <b>1 $</b> für Rumpfroboter spare <b>&gt;3 $</b> Treibstoff (beides Herstellerangaben)"),
+    E("Two jobs that decide a ship's fuel bill and uptime. On the engines, Wärtsilä's Expert Insight streams sensor data from the vessel, flags anomalies with AI and has Wärtsilä engineers check them before a maintenance recommendation goes to the crew; it does not replace the crew. An LNG tanker of the Japanese operator MMS started using it in 2020, NYK and its research arm MTI began a pilot on two LNG carriers in January 2021, and Wärtsilä now says crews on nearly 300 vessels use it. On the hull, Jotun's HullSkater (developed with Kongsberg, launched 2020) is a 200 kg magnetic crawler kept on board that removes early fouling before it hardens, in sessions of about four hours, 8 to 16 times a year. It is remote-controlled from Norway over 4G, with cameras inspecting before it brushes, so it is robotics more than AI; an algorithm schedules the cleanings. MSC signed the first commercial contract in September 2020 for the 14,000 TEU MSC EVA. AI for bunkering (refuelling) is still mostly research: fuel-price forecasts up to 60 days ahead (University of Manchester) and just-in-time arrival planning; we found no scaled commercial deployment. Loading is covered by the card on AI container terminals.",
+      "Zwei Aufgaben, die über Treibstoffkosten und Ausfallzeiten eines Schiffs entscheiden. An den Motoren überträgt Wärtsiläs Expert Insight Sensordaten vom Schiff, markiert Auffälligkeiten per KI und lässt sie von Wärtsilä-Ingenieuren prüfen, bevor eine Wartungsempfehlung an die Besatzung geht; die Besatzung ersetzt es nicht. Ein LNG-Tanker des japanischen Betreibers MMS nutzt es seit 2020, NYK und sein Forschungsinstitut MTI starteten im Januar 2021 einen Pilot auf zwei LNG-Tankern, und laut Wärtsilä nutzen es inzwischen Besatzungen auf fast 300 Schiffen. Am Rumpf arbeitet Jotuns HullSkater (mit Kongsberg entwickelt, seit 2020), ein 200 kg schwerer Magnetroboter, der an Bord bleibt und frühen Bewuchs entfernt, bevor er sich festsetzt, in Einsätzen von etwa vier Stunden, 8- bis 16-mal im Jahr. Er wird per 4G aus Norwegen ferngesteuert, Kameras prüfen vor dem Bürsten; das ist also eher Robotik als KI, ein Algorithmus plant die Reinigungen. MSC unterzeichnete im September 2020 den ersten kommerziellen Vertrag, für die MSC EVA mit 14.000 TEU. KI beim Bunkern (Betanken) ist noch überwiegend Forschung: Preisprognosen für Schiffstreibstoff bis 60 Tage voraus (University of Manchester) und Planung von Ankünften ohne Wartezeit; einen breiten kommerziellen Einsatz haben wir nicht gefunden. Das Beladen deckt die Karte zu KI in Containerterminals ab."),
+    E("Wärtsilä (NYK/MTI pilot, Apr 2021; MMS case study; Expert Insight page); Jotun/MSC release (Sep 2020); CNN; University of Manchester","Wärtsilä (NYK/MTI-Pilot, Apr. 2021; Fallstudie MMS; Seite zu Expert Insight); Mitteilung Jotun/MSC (Sep. 2020); CNN; University of Manchester"),
+    "warn", E("Vendor figures only; no independent fleet results","Nur Herstellerangaben; keine unabhängigen Flottenergebnisse")),
   U(1,"Zipline, Wing, Meituan","prod",2,"strong",
     E("Delivery & medical drones","Liefer- & Medizin-Drohnen"),
     E("millions of deliveries, scaling fast","Millionen Lieferungen, skaliert schnell"),
@@ -2714,6 +2723,7 @@ const URLS = {
   "Autonomous mine fleets":"https://computerworld.com/article/3461688/rio-tinto-reaches-autonomous-truck-milestone.html",
   "Autonomous rail yards":"https://heise.de/-10334771",
   "Autonomous ships":"https://www.yara.com/corporate-releases/yara-to-start-operating-the-worlds-first-fully-emission-free-container-ship/",
+  "Ship maintenance & hull care":"https://www.wartsila.com/media/news/13-04-2021-wartsila-s-next-level-predictive-maintenance-service-can-lead-to-fleet-wide-implementation-by-japanese-shipping-group-2894107",
   "Autonomous street cleaning":"https://www.sec.gov/Archives/edgar/data/1867729/000117184325004513/exh_991.htm",
   "Autonomous surgery steps":"https://doi.org/10.1126/scirobotics.adt5254",
   "Autonomous trucks":"https://www.sec.gov/Archives/edgar/data/1828108/000182810825000155/a25q3shareholderletter_f.htm",
@@ -3196,6 +3206,10 @@ const COMPANIES = {
     {n:"Yara Birkeland", u:"https://www.yara.com/news-and-media/media-library/press-kits/yara-birkeland-press-kit/"},
     {n:"Kongsberg", u:"https://www.kongsbergmaritime.com/"},
     {n:"MEGURI2040", u:"https://en.nippon-foundation.or.jp/news/articles/2026/20260327-112130.html"}],
+  "Ship maintenance & hull care":[
+    {n:"Wärtsilä (Expert Insight)", u:"https://www.wartsila.com/marine/maintain/lifecycle-solutions/expert-insight"},
+    {n:"Jotun (HullSkater)", u:"https://www.jotun.com/ww-en/products-and-services/solutions-and-brands/hull-skating-solutions/resources/meet-the-hullskater"},
+    {n:"Kongsberg", u:"https://www.kongsbergmaritime.com/"}],
   "Autonomous street cleaning":[
     {n:"WeRide", u:"https://www.weride.ai/"},
     {n:"Autowise.ai", u:"https://www.autowise.ai/"},
@@ -3670,6 +3684,7 @@ const COMPUTE = {
   "Autonomous trucks":[3,"train"],
   "eVTOL / flying taxis":[1,"edge"],
   "Autonomous ships":[1,"edge"],
+  "Ship maintenance & hull care":[1,"inf"],
   "Delivery & medical drones":[1,"edge"],
   "Sidewalk delivery robots":[1,"edge"],
   "Warehouse robots":[3,"train"],
@@ -3771,6 +3786,7 @@ const SINCE = {
   "Autonomous trucks":[2016, "pilot", "high"],
   "eVTOL / flying taxis":[2018, "pilot", "medium"],
   "Autonomous ships":[2022, "pilot", "medium"],
+  "Ship maintenance & hull care":[2020, "production", "medium"],
   "Delivery & medical drones":[2014, "pilot", "medium"],
   "Sidewalk delivery robots":[2016, "pilot", "high"],
   "Autonomous rail yards":[2017, "production", "medium"],
@@ -4205,6 +4221,12 @@ CLUSTERS.forEach(function(c){
 
 // ---- use-case translations (keyed by English use-case name) ----
 const MN_UC = {
+  "Ship maintenance & hull care":{
+    name:"Хөлөг онгоцны засвар үйлчилгээ ба их биеийн арчилгаа",
+    glab:"Хөдөлгүүрийн гажиг илрүүлэх, их биеийн робот; түлш цэнэглэлт одоохондоо судалгааны шатанд",
+    metric:"Wärtsilä-ийн хиймэл оюунт хөдөлгүүрийн хяналтыг <b>~300 хөлөг</b> дээр ашигладаг; Jotun-ийн хэлснээр их бие цэвэрлэх роботод зарцуулсан <b>1 доллар</b> бүр <b>3-аас дээш долларын</b> түлш хэмнэдэг (хоёулаа үйлдвэрлэгчийн тоо)",
+    detail:"Хөлөг онгоцны түлшний зардал, ажиллах хугацааг шийддэг хоёр ажил. Хөдөлгүүр дээр Wärtsilä-ийн Expert Insight хөлгөөс мэдрэгчийн өгөгдөл дамжуулж, хиймэл оюунаар гажгийг тэмдэглэж, Wärtsilä-ийн инженерүүдээр шалгуулсны дараа багийнханд засвар үйлчилгээний зөвлөмж өгдөг; багийг орлохгүй. Японы MMS компанийн LNG танкер 2020 оноос ашиглаж эхэлсэн, NYK болон түүний судалгааны хүрээлэн MTI 2021 оны 1-р сард хоёр LNG тээврийн хөлөг дээр туршилт эхлүүлсэн бөгөөд Wärtsilä-ийн хэлснээр одоо бараг 300 хөлгийн багийнхан ашигладаг. Их бие дээр Jotun-ийн HullSkater (Kongsberg-тэй хамтран бүтээсэн, 2020 оноос) нь хөлөг дээр байнга байдаг 200 кг жинтэй соронзон робот бөгөөд бохирдлыг хатуурахаас нь өмнө арилгадаг; нэг удаадаа 4 орчим цаг, жилд 8-16 удаа ажилладаг. Үүнийг Норвегиос 4G-ээр алсаас удирддаг, камер нь угаахаас өмнө шалгадаг тул хиймэл оюун гэхээсээ илүү робот техник; цэвэрлэгээний хуваарийг алгоритм гаргадаг. MSC 2020 оны 9-р сард 14,000 TEU-ийн багтаамжтай MSC EVA хөлгийн анхны арилжааны гэрээг байгуулсан. Түлш цэнэглэлтэд (bunkering) хиймэл оюун одоохондоо ихэвчлэн судалгааны шатанд байна: 60 хүртэл хоногийн өмнөх түлшний үнийн таамаг (Манчестерийн их сургууль), хүлээлтгүй ирэлтийг төлөвлөх; өргөн хэмжээний арилжааны хэрэглээ бид олоогүй. Ачилтыг чингэлэгийн терминал дахь хиймэл оюуны карт хамардаг.",
+    flag:"Зөвхөн үйлдвэрлэгчийн тоо; хараат бус флотын үр дүн байхгүй"},
   "AI in nuclear power plants":{
     name:"Атомын цахилгаан станц дахь хиймэл оюун",
     glab:"Баримт бичиг хайх, засвар үйлчилгээ төлөвлөх; реакторын удирдлагад биш",
