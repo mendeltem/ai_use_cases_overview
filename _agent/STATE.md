@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-15
-- Last change to the page: 2026-12-15
+- Last nightly check: 2026-12-16
+- Last change to the page: 2026-12-16
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -39,6 +39,7 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-13 [Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI](https://github.com/facebookresearch/brain-perception-decoder) (Meta (GitHub))
 - 2026-12-15 [How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex/) (OpenAI)
 - 2026-12-15 [At CodeRabbit, a designer turns ideas into software with Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex/) (OpenAI)
+- 2026-12-16 [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex/) (OpenAI)
 
 ## Open items: candidate news not yet added
 
@@ -63,8 +64,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-11 [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/): fits card 'Grid operation & load forecasting' (0.9); status research; outcome: CANOS-PST cut total line overloads by 31% and CANOS-Switch cuts overloads by 21% in simulations.
 - 2026-12-14 [How EchoStar put AI in every employee’s hands with AWS Quick](https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/): new use case: Enterprise-wide AI assistant deployment; status production; outcome: Deployed AWS Quick to more than 8,000 employees in Q3 2026 with high employee satisfaction and daily productivity gains.
 - 2026-12-14 [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api/): new use case: AI liability insurance for agents; status pilot; outcome: Ollive's system, built with the Decisions API, was 8% more accurate in that test.
-- 2026-12-15 [AI-powered bunker fuel forecasting to help shipping industry](https://www.manchester.ac.uk/about/news/ai-powered-bunker-fuel-forecasting-to-help-shipping-industry/): new use case: AI for ship bunkering (refuelling); status research and pilots; outcome (from search excerpts only): the University of Manchester's MarineFuelAI forecasts bunker fuel prices per grade at several ports up to 60 days ahead; a project with Catapult Connected Places and the Port of Aberdeen built tools to optimise bunkering and electric vessel charging; an AI4Europe case study describes just-in-time bunkering that plans arrival times to cut waiting at port; no measured outcome and no scaled commercial deployment found. Not added yet: mentioned only as research in the card 'Ship maintenance & hull care' (2026-12-15); a card of its own needs a deployment with a measured outcome. Pages not opened (hosts blocked in this environment). Further sources: [AI4Europe, just-in-time bunkering](https://www.ai4europe.eu/business-and-industry/case-studies/just-time-bunkering), [Policy@Manchester, ports of the future](https://blog.policy.manchester.ac.uk/posts/2025/07/ports-of-the-future-ai-powered-maritime-innovation-for-decarbonising-ports-and-vessel-routes)
-  - DE: Neuer Use Case: KI beim Bunkern (Betanken von Schiffen); Status Forschung und Pilotprojekte; Ergebnis (nur aus Suchauszügen): MarineFuelAI der University of Manchester sagt Preise für Schiffstreibstoff je Sorte an mehreren Häfen bis 60 Tage voraus; ein Projekt mit Catapult Connected Places und dem Hafen Aberdeen entwickelte Werkzeuge, um Bunkern und das Laden elektrischer Schiffe zu optimieren; eine Fallstudie von AI4Europe beschreibt Just-in-time-Bunkern, das Ankunftszeiten plant, damit Schiffe im Hafen weniger warten; kein gemessenes Ergebnis und kein breiter kommerzieller Einsatz gefunden. Noch nicht aufgenommen: in der Karte „Schiffswartung & Rumpfpflege“ (2026-12-15) nur als Forschung erwähnt; eine eigene Karte braucht einen Einsatz mit gemessenem Ergebnis. Seiten nicht geöffnet (Hosts in dieser Umgebung gesperrt).
+- 2026-12-15 [How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/): new use case: Agentic AI assistant for large-scale event operations; status production; outcome: The agent handled 10–15 prompts per minute at the start of the work.
+- 2026-12-15 [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/): fits card 'Finance / accounting' (0.9); status announced; outcome: Expected to cut Treasury's processing time for account opening: new branch and entity from 5–7 weeks to 2–3 weeks, exist
 
 ## Update procedure
 
@@ -103,8 +104,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-15",
- "last_update": "2026-12-15",
+ "last_run": "2026-12-16",
+ "last_update": "2026-12-16",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -265,6 +266,12 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/",
    "feed": "OpenAI"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
+   "feed": "OpenAI"
   }
  ],
  "candidates": [
@@ -393,6 +400,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api/",
    "note": "new use case: AI liability insurance for agents; status pilot; outcome: Ollive's system, built with the Decisions API, was 8% more accurate in that test."
+  },
+  {
+   "date": "2026-12-15",
+   "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+   "note": "new use case: Agentic AI assistant for large-scale event operations; status production; outcome: The agent handled 10–15 prompts per minute at the start of the work."
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+   "note": "fits card 'Finance / accounting' (0.9); status announced; outcome: Expected to cut Treasury's processing time for account opening: new branch and entity from 5–7 weeks to 2–3 weeks, exist"
   }
  ]
 }
