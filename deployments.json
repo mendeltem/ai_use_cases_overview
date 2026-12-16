@@ -3692,6 +3692,16 @@
           "yr": "2026"
         },
         {
+          "n": "AlphaFold Kinome, Google DeepMind with EMBL-EBI",
+          "c": "GBR",
+          "la": 51.536,
+          "lo": -0.122,
+          "en": "On 10 December 2026 Google DeepMind released AlphaFold Kinome, built on AlphaFold 3, which predicts which kinase switches on which protein site; with EMBL-EBI more than 150 million predictions for humans and five model organisms went into the AlphaFold Database, free for non-commercial research (CC-BY-NC). DeepMind reports the known kinase in the top 12 of 372 candidates on average (vendor figure); the model itself is not released.",
+          "de": "Am 10. Dezember 2026 veröffentlichte Google DeepMind AlphaFold Kinome auf Basis von AlphaFold 3; es sagt vorher, welche Kinase welche Proteinstelle schaltet. Mit dem EMBL-EBI kamen über 150 Millionen Vorhersagen für den Menschen und fünf Modellorganismen in die AlphaFold-Datenbank, frei für nichtkommerzielle Forschung (CC-BY-NC). DeepMind meldet die bekannte Kinase im Mittel unter den besten 12 von 372 Kandidaten (Herstellerangabe); das Modell selbst ist nicht freigegeben.",
+          "src": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "yr": "2026"
+        },
+        {
           "n": "Institute for Protein Design, University of Washington, Seattle",
           "c": "USA",
           "la": 47.652,
