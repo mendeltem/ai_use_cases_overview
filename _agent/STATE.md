@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-17
-- Last change to the page: 2026-12-17
+- Last nightly check: 2026-12-18
+- Last change to the page: 2026-12-18
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -42,6 +42,7 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-16 [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex/) (OpenAI)
 - 2026-12-17 [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews/) (OpenAI)
 - 2026-12-17 [How Sevii builds autonomous cyber defense agents with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/) (AWS)
+- 2026-12-18 [Inside our project to curb stop-and-go traffic](https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/) (Google)
 
 ## Open items: candidate news not yet added
 
@@ -69,6 +70,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-15 [How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/): new use case: Agentic AI assistant for large-scale event operations; status production; outcome: The agent handled 10–15 prompts per minute at the start of the work.
 - 2026-12-15 [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/): fits card 'Finance / accounting' (0.9); status announced; outcome: Expected to cut Treasury's processing time for account opening: new branch and entity from 5–7 weeks to 2–3 weeks, exist
 - 2026-12-16 [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw/): fits card 'Machine translation' (0.6); status released; outcome: The service went live in December 2026.
+- 2026-12-17 [Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/): new use case: Agent-driven MLOps pipeline automation; status production; outcome: Onboarding a new model to the pipeline with the template dropped from a week of work to a median of 4.3 hours across 11 
+- 2026-12-17 [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted/): new use case: Internal enterprise AI adoption for marketing and events; status production; outcome: Around 600 hours returned to events work through automation; 84,000+ ChatGPT interactions in 2026 to date, with usage mo
 
 ## Update procedure
 
@@ -107,8 +110,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-17",
- "last_update": "2026-12-17",
+ "last_run": "2026-12-18",
+ "last_update": "2026-12-18",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -287,6 +290,12 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
    "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
    "feed": "AWS"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Inside our project to curb stop-and-go traffic",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+   "feed": "Google"
   }
  ],
  "candidates": [
@@ -433,6 +442,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "How Deutsche Telekom turns conversation into connection",
    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
    "note": "fits card 'Machine translation' (0.6); status released; outcome: The service went live in December 2026."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+   "note": "new use case: Agent-driven MLOps pipeline automation; status production; outcome: Onboarding a new model to the pipeline with the template dropped from a week of work to a median of 4.3 hours across 11 "
+  },
+  {
+   "date": "2026-12-17",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted/",
+   "note": "new use case: Internal enterprise AI adoption for marketing and events; status production; outcome: Around 600 hours returned to events work through automation; 84,000+ ChatGPT interactions in 2026 to date, with usage mo"
   }
  ]
 }
