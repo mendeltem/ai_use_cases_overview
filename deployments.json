@@ -1,5 +1,5 @@
 {
-  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened). Card \"AI in nuclear power plants\" added 2026-12-15 (sources from search excerpts; pages not opened, hosts blocked in this environment). Card \"AI in rocket design\" added 2026-12-19 (sources opened).",
+  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened). Card \"AI in nuclear power plants\" added 2026-12-15 (sources from search excerpts; pages not opened, hosts blocked in this environment). Card \"AI in rocket design\" added 2026-12-19 (sources opened). Cards \"Freight forwarding & brokerage agents\", \"Drone as first responder\", \"Clinical evidence assistant for doctors\", \"Agentic chart review for drug side effects\" and \"AI formal verification of production code\" added 2026-12-19 (sources opened, AlphaProof Code from coverage).",
   "use_cases": {
     "robotaxis-autonomous-driving": {
       "name": {
@@ -5648,6 +5648,52 @@
           "de": "Ryan McClelland entwirft Einzelteile für Missionen mit kommerzieller Generative-Design-Software („evolved structures“), bis zu zwei Drittel leichter; Ingenieure prüfen jeden Entwurf.",
           "src": "https://www.nasa.gov/technology/nasa-turns-to-ai-to-design-mission-hardware/",
           "yr": "2023"
+        }
+      ]
+    },
+    "freight-forwarding-brokerage-agents": {
+      "name": {
+        "en": "Freight forwarding & brokerage agents",
+        "de": "Agenten in Spedition & Frachtvermittlung"
+      },
+      "places": [
+        {
+          "n": "C.H. Robinson global forwarding, Shanghai",
+          "c": "China",
+          "la": 31.23,
+          "lo": 121.47,
+          "en": "C.H. Robinson's ocean booking agents went live in China in August 2026. To price a Shanghai shipment, an agent first works out which of the city's two ports and 43 terminals the shipper means.",
+          "de": "Die Buchungsagenten von C.H. Robinson für Seefracht laufen seit August 2026 in China. Für eine Sendung ab Shanghai klärt ein Agent zuerst, welchen der zwei Häfen und welches der 43 Terminals der Verlader meint.",
+          "src": "https://www.chrobinson.com/en-sg/about-us/newsroom/press-releases/2026/lean-ai-freight-forwarding-agents/",
+          "yr": "2026"
+        }
+      ]
+    },
+    "drone-as-first-responder": {
+      "name": {
+        "en": "Drone as first responder",
+        "de": "Drohne als Ersthelfer"
+      },
+      "places": [
+        {
+          "n": "Madison Precinct, Metro Nashville Police, Tennessee",
+          "c": "USA",
+          "la": 36.26,
+          "lo": -86.71,
+          "en": "Trial from 26 May to 7 August 2026: three Skydio X10 on the precinct roof, flown remotely by four pilots, 360 calls; drone on scene in 2 minutes on average against 15 for officers.",
+          "de": "Test vom 26. Mai bis 7. August 2026: drei Skydio X10 auf dem Dach der Wache, ferngesteuert von vier Piloten, 360 Einsätze; Drohne im Schnitt nach 2 Minuten vor Ort, Streife nach 15.",
+          "src": "https://www.nashville.gov/sites/default/files/2026-12/DFR_Piolot_Presentation_Final.pdf",
+          "yr": "2026"
+        },
+        {
+          "n": "New Castle County Police, Delaware",
+          "c": "USA",
+          "la": 39.68,
+          "lo": -75.6,
+          "en": "1,214 drone missions from May to October 2026; first on scene at 756 of 844 dispatched 911 calls, 195 calls closed without a patrol car.",
+          "de": "1.214 Drohneneinsätze von Mai bis Oktober 2026; zuerst vor Ort bei 756 von 844 disponierten Notrufen, 195 Einsätze ohne Streifenwagen abgeschlossen.",
+          "src": "https://dronexl.co/2026/11/21/new-castle-county-police-drones-first-on-scene-dashboard-skydio-x10/",
+          "yr": "2026"
         }
       ]
     }
