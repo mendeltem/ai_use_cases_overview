@@ -1,5 +1,5 @@
 {
-  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened). Card \"AI in nuclear power plants\" added 2026-12-15 (sources from search excerpts; pages not opened, hosts blocked in this environment).",
+  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened). Card \"AI in nuclear power plants\" added 2026-12-15 (sources from search excerpts; pages not opened, hosts blocked in this environment). Card \"AI in rocket design\" added 2026-12-19 (sources opened).",
   "use_cases": {
     "robotaxis-autonomous-driving": {
       "name": {
@@ -5619,6 +5619,34 @@
           "en": "AeroFarms filed for Chapter 11 in June 2023; it said its Danville farm, meant to be the most technologically advanced indoor aeroponic farm, kept growing at scale during the process.",
           "de": "AeroFarms beantragte im Juni 2023 Gläubigerschutz nach Chapter 11; die Farm in Danville, die die technisch fortschrittlichste aeroponische Indoor-Farm werden sollte, lief laut Firma im Verfahren weiter.",
           "src": "https://www.fooddive.com/news/aerofarms-files-chapter-11-bankruptcy-protection/652598/",
+          "yr": "2023"
+        }
+      ]
+    },
+    "ai-in-rocket-design": {
+      "name": {
+        "en": "AI in rocket design",
+        "de": "KI im Raketenentwurf"
+      },
+      "places": [
+        {
+          "n": "Airborne Engineering test site, Westcott, Buckinghamshire",
+          "c": "UK",
+          "la": 51.85,
+          "lo": -0.96,
+          "en": "LEAP 71 hot-fired its first Noyron-designed engine here on 14 June 2024: a 5 kN thruster for kerosene and liquid oxygen, including a 12-second burn.",
+          "de": "LEAP 71 zündete hier am 14. Juni 2024 sein erstes von Noyron entworfenes Triebwerk: eine 5-kN-Schubdüse für Kerosin und flüssigen Sauerstoff, auch für einen Lauf von 12 Sekunden.",
+          "src": "https://leap71.com/2024/06/18/leap-71-hot-fires-3d-printed-liquid-fuel-rocket-engine-designed-through-noyron-computational-model/",
+          "yr": "2024"
+        },
+        {
+          "n": "NASA Goddard Space Flight Center, Greenbelt, Maryland",
+          "c": "USA",
+          "la": 38.99,
+          "lo": -76.85,
+          "en": "Ryan McClelland designs one-off mission parts with commercial generative-design software ('evolved structures'), up to two-thirds lighter; engineers still check each design.",
+          "de": "Ryan McClelland entwirft Einzelteile für Missionen mit kommerzieller Generative-Design-Software („evolved structures“), bis zu zwei Drittel leichter; Ingenieure prüfen jeden Entwurf.",
+          "src": "https://www.nasa.gov/technology/nasa-turns-to-ai-to-design-mission-hardware/",
           "yr": "2023"
         }
       ]
