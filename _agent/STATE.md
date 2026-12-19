@@ -45,6 +45,7 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-18 [Inside our project to curb stop-and-go traffic](https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/) (Google)
 - 2026-12-19 [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo/) (OpenAI)
 - 2026-12-19 [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors/) (OpenAI)
+- 2026-12-19 [AI Video, Image and Audio API Pricing](https://dev.runway.com/pricing) (Runway)
 
 ## Open items: candidate news not yet added
 
