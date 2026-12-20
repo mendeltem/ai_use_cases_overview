@@ -1,5 +1,5 @@
 {
-  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened). Card \"AI in nuclear power plants\" added 2026-12-15 (sources from search excerpts; pages not opened, hosts blocked in this environment). Card \"AI in rocket design\" added 2026-12-19 (sources opened). Cards \"Freight forwarding & brokerage agents\", \"Drone as first responder\", \"Clinical evidence assistant for doctors\", \"Agentic chart review for drug side effects\" and \"AI formal verification of production code\" added 2026-12-19 (sources opened, AlphaProof Code from coverage).",
+  "_about": "Where each use case is deployed. Shared by the use-case board and the Supply Atlas globe. 'site' = name of a site in the Supply Atlas (its coordinates and AI evidence come from there); otherwise la/lo are given. Researched 2026-10-06; extended 2026-10-06 (second pass, 5 research agents, sources opened). Card \"Autonomous cargo aircraft\" added 2026-12-12 (sources opened). Card \"Robotic vertical farms\" added 2026-12-12 (sources opened). Card \"AI in nuclear power plants\" added 2026-12-15 (sources from search excerpts; pages not opened, hosts blocked in this environment). Card \"AI in rocket design\" added 2026-12-19 (sources opened). Cards \"Freight forwarding & brokerage agents\", \"Drone as first responder\", \"Clinical evidence assistant for doctors\", \"Agentic chart review for drug side effects\" and \"AI formal verification of production code\" added 2026-12-19 (sources opened, AlphaProof Code from coverage). Cards \"AI assistant for call-centre staff\", \"AI self-referral for talking therapy\", \"AI summaries in asylum decisions\", \"AI contrail avoidance in flight planning\" and \"AI detection of match-fixing\" added 2026-12-20 (sources opened except Sportradar and the Surrey page, which rest on search excerpts).",
   "use_cases": {
     "robotaxis-autonomous-driving": {
       "name": {
@@ -5694,6 +5694,106 @@
           "de": "1.214 Drohneneinsätze von Mai bis Oktober 2026; zuerst vor Ort bei 756 von 844 disponierten Notrufen, 195 Einsätze ohne Streifenwagen abgeschlossen.",
           "src": "https://dronexl.co/2026/11/21/new-castle-county-police-drones-first-on-scene-dashboard-skydio-x10/",
           "yr": "2026"
+        }
+      ]
+    },
+    "ai-assistant-for-call-centre-staff": {
+      "name": {
+        "en": "AI assistant for call-centre staff",
+        "de": "KI-Assistent für Callcenter-Beschäftigte"
+      },
+      "places": [
+        {
+          "n": "Customer support offices of the study firm, Philippines",
+          "c": "PHL",
+          "la": 14.6,
+          "lo": 120.98,
+          "en": "Most of the 5,179 agents in the study work from offices in the Philippines. The paper does not name the city; the point marks Manila as an approximation.",
+          "de": "Die meisten der 5.179 Beschäftigten der Studie arbeiten in Büros auf den Philippinen. Die Stadt nennt die Studie nicht; der Punkt markiert Manila als Näherung.",
+          "src": "https://arxiv.org/abs/2304.11771",
+          "yr": "2020"
+        }
+      ]
+    },
+    "ai-self-referral-for-talking-therapy": {
+      "name": {
+        "en": "AI self-referral for talking therapy",
+        "de": "KI-Selbstanmeldung für Psychotherapie"
+      },
+      "places": [
+        {
+          "n": "Mind Matters Surrey (NHS Talking Therapies), Surrey",
+          "c": "GBR",
+          "la": 51.24,
+          "lo": -0.57,
+          "en": "Surrey and Borders Partnership's Mind Matters service uses the Limbic chatbot on its website for self-referral (January 2023). The point marks Guildford as an approximation for the county-wide service.",
+          "de": "Der Dienst Mind Matters von Surrey and Borders Partnership nutzt den Limbic-Chatbot auf seiner Webseite für Selbstanmeldungen (Januar 2023). Der Punkt markiert Guildford als Näherung für den landkreisweiten Dienst.",
+          "src": "https://www.sabp.nhs.uk/news/ai-chatbot-used-mind-matters-surrey-awarded-medical-device-status",
+          "yr": "2023"
+        }
+      ]
+    },
+    "ai-summaries-in-asylum-decisions": {
+      "name": {
+        "en": "AI summaries in asylum decisions",
+        "de": "KI-Zusammenfassungen in Asylverfahren"
+      },
+      "places": [
+        {
+          "n": "UK Home Office, 2 Marsham Street, London",
+          "c": "GBR",
+          "la": 51.495,
+          "lo": -0.131,
+          "en": "Home Office headquarters; asylum caseworkers work at several sites. Policy search (APS) in full use since July 2025, interview summaries (ACS) since April 2026; 45 of 203 summaries failed initial expert checks after the rollout.",
+          "de": "Sitz des Home Office; die Asylentscheider arbeiten an mehreren Standorten. Länderinfo-Suche (APS) seit Juli 2025 voll im Einsatz, Zusammenfassungen (ACS) seit April 2026; 45 von 203 Zusammenfassungen fielen nach der Einführung bei der ersten Expertenprüfung durch.",
+          "src": "https://www.theregister.com/public-sector/2026/10/13/home-office-asylum-ai-flunks-one-in-five-accuracy-checks/5302649",
+          "yr": "2026"
+        }
+      ]
+    },
+    "ai-contrail-avoidance-in-flight-planning": {
+      "name": {
+        "en": "AI contrail avoidance in flight planning",
+        "de": "Kondensstreifen vermeiden mit KI-Flugplanung"
+      },
+      "places": [
+        {
+          "n": "American Airlines headquarters, Fort Worth, Texas",
+          "c": "USA",
+          "la": 32.84,
+          "lo": -97.05,
+          "en": "American's dispatchers planned contrail avoidance for eastbound flights from the US to Europe on 28 city pairs, 15 January to 13 May 2025; contrail formation fell 62% on the 112 flights that flew the plan.",
+          "de": "Die Dispatcher von American planten vom 15. Januar bis 13. Mai 2025 das Ausweichen für Ostflüge aus den USA nach Europa auf 28 Verbindungen; bei den 112 Flügen, die den Plan flogen, sank die Streifenbildung um 62 %.",
+          "src": "https://arxiv.org/abs/2603.06909",
+          "yr": "2025"
+        },
+        {
+          "n": "Flightkeys, Vienna",
+          "c": "AUT",
+          "la": 48.21,
+          "lo": 16.37,
+          "en": "The ML contrail forecast was built into Flightkeys' standard flight planning platform, so dispatchers could plan avoidance inside their normal workflow.",
+          "de": "Die ML-Prognose für Kondensstreifen wurde in die normale Flugplanungsplattform von Flightkeys eingebaut, sodass die Dispatcher das Ausweichen im gewohnten Ablauf planen konnten.",
+          "src": "https://arxiv.org/abs/2603.06909",
+          "yr": "2025"
+        }
+      ]
+    },
+    "ai-detection-of-match-fixing": {
+      "name": {
+        "en": "AI detection of match-fixing",
+        "de": "KI-Erkennung von Spielmanipulation"
+      },
+      "places": [
+        {
+          "n": "Sportradar headquarters, St. Gallen",
+          "c": "CHE",
+          "la": 47.42,
+          "lo": 9.37,
+          "en": "Sportradar's UFDS monitors betting odds worldwide and is free for federations and leagues since October 2021; in 2025 it flagged 682 suspicious matches through AI analysis (company figures).",
+          "de": "Das UFDS von Sportradar überwacht Wettquoten weltweit und ist seit Oktober 2021 für Verbände und Ligen kostenlos; 2025 markierte es 682 verdächtige Spiele per KI-Analyse (Firmenangaben).",
+          "src": "https://sportradar.com/content-hub/news/sports-integrity-strengthens-as-global-match-fixing-declines-in-2025/",
+          "yr": "2025"
         }
       ]
     }
