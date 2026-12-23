@@ -3,7 +3,7 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-19
+- Last nightly check: 2026-12-23
 - Last change to the page: 2026-12-19
 - Sections checked in the last run: card details (all clusters), header date
 
@@ -45,7 +45,6 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-18 [Inside our project to curb stop-and-go traffic](https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/) (Google)
 - 2026-12-19 [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo/) (OpenAI)
 - 2026-12-19 [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors/) (OpenAI)
-- 2026-12-19 [AI Video, Image and Audio API Pricing](https://dev.runway.com/pricing) (Runway)
 
 ## Open items: candidate news not yet added
 
@@ -76,6 +75,18 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-17 [Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/): new use case: Agent-driven MLOps pipeline automation; status production; outcome: Onboarding a new model to the pipeline with the template dropped from a week of work to a median of 4.3 hours across 11 
 - 2026-12-17 [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted/): new use case: Internal enterprise AI adoption for marketing and events; status production; outcome: Around 600 hours returned to events work through automation; 84,000+ ChatGPT interactions in 2026 to date, with usage mo
 - 2026-12-18 [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched/): fits card 'AI in chip design (EDA)' (0.9); status research; outcome: OpenAI models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours, a
+- 2026-12-22 [GM is building its new in-car OnStar assistant with Google Cloud and Gemini](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/): new use case: In-car AI voice assistant; status announced; outcome: The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come a
+- 2026-12-22 [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/): new use case: Agentic RL optimization loop for production incident response; status production; outcome: P2 incident recall rose from 55.6% to 95.7% in offline evaluation and from 45.3% to 93.3% in online production evaluatio
+- 2026-12-21 [Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/): new use case: Legacy ETL migration with AI agents; status production; outcome: SLIM reduces migration costs by up to 80 percent and migration time by about 50 percent.
+- 2026-12-21 [Cyber security LLM training and long-context inference at TrendAI](https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/): new use case: Cyber security LLM training and long-context inference; status production; outcome: Improved cyber security reasoning during model training and efficient serving of customized models for long-input worklo
+- 2026-12-22 [Bringing real-time security oversight to AI agents](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/): fits card 'Autonomous SOC agents (AI vs AI)' (0.9); status early access; outcome: It cut successful prompt injections by nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Fla
+- 2026-12-22 [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/): fits card 'Autonomous SOC agents (AI vs AI)' (0.9); status early access; outcome: The security oversight agent cuts successful attacks while keeping workflows moving, with 4x fewer attacks than a purely
+- 2026-12-21 [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/): new use case: AI for theoretical physics research; status research; outcome: Physicists developed the simplest model yet of an accelerating universe in M-theory and a proof of principle for simulat
+- 2026-12-21 [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/): new use case: AI financial analysis for deal teams; status released; outcome: Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+- 2026-12-22 [From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/): fits card 'Conversational shopping assistants' (0.6); status production; outcome: Customer engagement increased by 10 percent compared with the previous keyword search.
+- 2026-12-22 [How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge](https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/): new use case: Enterprise code LLM post-training (ABAP); status research; outcome: Substantial domain gains on a held-out SAP Ariba implementation evaluation dataset and measurable ABAP capability gains 
+- 2026-12-22 [MIT engineers use AI to reduce wear and tear in green hydrogen production](https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222): new use case: AI optimization of electrolyzer operation for green hydrogen; status research; outcome: reducing material degradation by about 60 percent compared with a model that factored in electricity cost alone
+- 2026-12-21 [The next generation of game development](https://openai.com/index/next-generation-game-development/): fits card 'Game development' (0.9); status early access; outcome: OpenAI used GPT‑Ada to build two games: CRITTERZ and Bite Size Town.
 
 ## Update procedure
 
@@ -114,7 +125,7 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-19",
+ "last_run": "2026-12-23",
  "last_update": "2026-12-19",
  "sections_checked": [
   "card details (all clusters)",
@@ -476,6 +487,78 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "From better models to faster inference with Etched",
    "url": "https://openai.com/index/faster-inference-with-etched/",
    "note": "fits card 'AI in chip design (EDA)' (0.9); status research; outcome: OpenAI models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours, a"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+   "note": "new use case: In-car AI voice assistant; status announced; outcome: The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come a"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "note": "new use case: Agentic RL optimization loop for production incident response; status production; outcome: P2 incident recall rose from 55.6% to 95.7% in offline evaluation and from 45.3% to 93.3% in online production evaluatio"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "note": "new use case: Legacy ETL migration with AI agents; status production; outcome: SLIM reduces migration costs by up to 80 percent and migration time by about 50 percent."
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Cyber security LLM training and long-context inference at TrendAI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+   "note": "new use case: Cyber security LLM training and long-context inference; status production; outcome: Improved cyber security reasoning during model training and efficient serving of customized models for long-input worklo"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "note": "fits card 'Autonomous SOC agents (AI vs AI)' (0.9); status early access; outcome: It cut successful prompt injections by nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Fla"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "note": "fits card 'Autonomous SOC agents (AI vs AI)' (0.9); status early access; outcome: The security oversight agent cuts successful attacks while keeping workflows moving, with 4x fewer attacks than a purely"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "note": "new use case: AI for theoretical physics research; status research; outcome: Physicists developed the simplest model yet of an accelerating universe in M-theory and a proof of principle for simulat"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
+   "note": "new use case: AI financial analysis for deal teams; status released; outcome: Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "note": "fits card 'Conversational shopping assistants' (0.6); status production; outcome: Customer engagement increased by 10 percent compared with the previous keyword search."
+  },
+  {
+   "date": "2026-12-22",
+   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+   "note": "new use case: Enterprise code LLM post-training (ABAP); status research; outcome: Substantial domain gains on a held-out SAP Ariba implementation evaluation dataset and measurable ABAP capability gains "
+  },
+  {
+   "date": "2026-12-22",
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "note": "new use case: AI optimization of electrolyzer operation for green hydrogen; status research; outcome: reducing material degradation by about 60 percent compared with a model that factored in electricity cost alone"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development/",
+   "note": "fits card 'Game development' (0.9); status early access; outcome: OpenAI used GPT‑Ada to build two games: CRITTERZ and Bite Size Town."
   }
  ]
 }
