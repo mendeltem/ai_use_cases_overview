@@ -3,8 +3,8 @@
 This file is the update log for the automated nightly maintenance of this site. It is not linked from the page and,
 because it sits in a folder that starts with an underscore, GitHub Pages (Jekyll) does not publish it.
 
-- Last nightly check: 2026-12-23
-- Last change to the page: 2026-12-19
+- Last nightly check: 2026-12-24
+- Last change to the page: 2026-12-24
 - Sections checked in the last run: card details (all clusters), header date
 
 ## What this page covers
@@ -45,6 +45,7 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 - 2026-12-18 [Inside our project to curb stop-and-go traffic](https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/) (Google)
 - 2026-12-19 [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo/) (OpenAI)
 - 2026-12-19 [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors/) (OpenAI)
+- 2026-12-24 [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/) (AWS)
 
 ## Open items: candidate news not yet added
 
@@ -125,8 +126,8 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
 
 <!-- state-json
 {
- "last_run": "2026-12-23",
- "last_update": "2026-12-19",
+ "last_run": "2026-12-24",
+ "last_update": "2026-12-24",
  "sections_checked": [
   "card details (all clusters)",
   "header date"
@@ -323,6 +324,12 @@ One `index.html` with all cards (EN/DE in `UC`, Mongolian in `MN_UC`), places in
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors/",
    "feed": "OpenAI"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "feed": "AWS"
   }
  ],
  "candidates": [
